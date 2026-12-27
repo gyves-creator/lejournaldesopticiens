@@ -37,7 +37,7 @@ publication:
     11: 1
     14: 1
     18: 1
-  fenetre_heures: 48
+  fenetre_heures: 120   # 5 jours : sujets de consommation moins fréquents que l'actualité générale
   mots_min: 250
   matiere_min: 400
   medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir", "msn.com", "zonebourse.com"]
@@ -59,7 +59,7 @@ breves:
   max_par_jour: 10        # démarrage prudent
   heure_debut: 6
   heure_fin: 21
-  fenetre_heures: 12
+  fenetre_heures: 36
 
 ia:
   persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
