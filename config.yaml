@@ -7,7 +7,7 @@
 
 site:
   nom: "Le Journal des Opticiens"   # nom affiché partout (pages fixes comprises, via {{nom}})
-  slogan: "L'actualité des opticiens et de leurs clients"
+  slogan: "Des deux côtés du comptoir"
   titre_accueil: "Le Journal des Opticiens : l'info des porteurs de lunettes"
   description_accueil: "Avant de passer chez l'opticien, découvrez ce que vous paierez vraiment, ce qui vous sera remboursé et les droits qui vous protègent en cas de litige."
   domaine: "www.lejournaldesopticiens.fr"   # adresse officielle (la version sans www y est redirigée)
