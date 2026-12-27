@@ -1,0 +1,174 @@
+# ─────────────────────────────────────────────────────────────
+#  www.lejournaldesopticiens.fr — configuration (c'est le seul fichier à modifier)
+#  Le journal de ceux qui portent des lunettes ou des lentilles : prix, remboursements, droits, bien acheter, et le métier d'opticien.
+#  Partage des sujets : Le Journal des Opticiens = le côté client (acheter, payer, se faire rembourser, ses droits) et les carrières ;
+#  Optiquali = la profession, le marché, les produits ; Opticeum = la santé de la vue et de l'audition.
+# ─────────────────────────────────────────────────────────────
+
+site:
+  nom: "Le Journal des Opticiens"   # nom affiché partout (pages fixes comprises, via {{nom}})
+  slogan: "Lunettes, lentilles, opticiens : tout ce qu'il faut savoir avant d'acheter"
+  titre_accueil: "Le Journal des Opticiens : prix, remboursements et droits des porteurs de lunettes"
+  description_accueil: "Prix des lunettes, 100 % Santé, mutuelles, devis, achats en ligne, arnaques et litiges, métier d'opticien : l'actualité utile aux porteurs de lunettes et de lentilles, chaque jour."
+  domaine: "www.lejournaldesopticiens.fr"   # adresse officielle (la version sans www y est redirigée)
+  langue: "fr"
+  fuseau: "Europe/Paris"
+  sujet: "les lunettes, les lentilles et les opticiens"   # utilisé dans les textes du pied de page et des pages
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction du Journal des Opticiens dans sa charte éditoriale. Il ne remplace pas l'avis d'un opticien, d'un ophtalmologiste ou d'un conseiller juridique."
+  afficher_sources: true
+  adsense_client: "ca-pub-2944434087067586"   # même compte AdSense que vos autres sites (ajouter le site dans AdSense)
+  adsense_emplacements:
+    article_haut: ""
+    article_bas: ""
+  ga4: ""                        # À COMPLÉTER : identifiant Google Analytics (G-XXXXXXXXXX)
+  contact: "contact@lejournaldesopticiens.fr"   # À CRÉER : adresse e-mail (offre Zimbra du domaine)
+  directeur_publication: "Françis Gaubert"      # À CONFIRMER (repris d'Opticeum)
+  url_mentions: "/mentions-legales"
+  url_confidentialite: "/politique-de-confidentialite"
+  responsables: []               # À COMPLÉTER si besoin (nom + lien), comme sur vos autres sites
+
+publication:
+  articles_par_jour: 3    # démarrage prudent (la limite gratuite de Groq est partagée avec vos autres sites)
+  max_par_passage: 3      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard
+  heure_debut: 7
+  heure_fin: 21
+  creneaux:
+    8: 1
+    12: 1
+    17: 1
+  fenetre_heures: 48
+  mots_min: 250
+  matiere_min: 400
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir", "msn.com", "zonebourse.com"]
+  # Exclus de toutes les rubriques : promos et bons plans, bourse, sport, people et vie privée, faits divers sans lien,
+  # médecines non prouvées présentées comme des traitements
+  exclure_partout: 'bon(s)? plan|code(s)? promo|soldes|black friday|vente(s)? flash|\bdeal\b|\bbourse\b|cac ?40|wall street|cours de l.action|dividende|\bcrypto|bitcoin|football|ligue 1|ligue des champions|rugby|tennis|jeux olympiques|formule 1|cyclisme|\bpeople\b|téléréalité|horoscope|astrolog|homéopath|naturopath|meurtre|homicide|féminicide|braquage|garde à vue|œil (au beurre noir|de moscou)|coup d.œil|à vue d.œil|en vue de|point de vue|vue (sur la mer|imprenable|panoramique)|perdu de vue|lunette astronomique|télescope|fibre optique|illusion d.optique'
+
+newsletter:                      # désactivée pour le moment (formulaire vide = masqué, workflow sans horaire)
+  nom: "La semaine du Journal des Opticiens"
+  liste_brevo: 0
+  formulaire: ""
+  expediteur_nom: "Le Journal des Opticiens"
+  expediteur_email: "contact@lejournaldesopticiens.fr"
+  nb_articles: 8
+
+breves:
+  par_passage: 1
+  max_par_passage: 3      # rattrapage des brèves en retard (jamais plus de 3 par passage, ni plus de max_par_jour)
+  max_par_jour: 10        # démarrage prudent
+  heure_debut: 6
+  heure_fin: 21
+  fenetre_heures: 12
+
+ia:
+  persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
+    Style d'un magazine de consommation grand public : clair, concret et pédagogique, comme un journaliste qui aide le lecteur à faire les bons choix. Tu pars de la situation du porteur de lunettes ou de lentilles (ce qu'il paie, ce qui est remboursé, ce qu'il a le droit de demander), tu expliques chaque terme technique ou administratif en quelques mots et tu vas droit à l'utile : ce qui change, pour qui, à partir de quand, quelle démarche. Ton posé et rassurant, jamais alarmiste, jamais publicitaire.
+  fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
+                  # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
+    - nom: groq
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-120b"
+    - nom: groq-qwen
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "qwen/qwen3.8-27b"
+    - nom: groq-20b
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-20b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 90
+
+
+_consignes_conso: &consignes_conso |
+  Sujet de consommation. Règles impératives :
+  - Prix, tarifs, plafonds, montants remboursés et délais : seulement ceux des textes, attribués à leur source (Assurance maladie,
+    ministère, DGCCRF, UFC-Que Choisir, mutuelle, enseigne…), avec leur date ou leur période si elle est indiquée.
+  - Distingue une règle officielle (loi, décret, Assurance maladie, DGCCRF) d'une pratique commerciale (offre d'une enseigne, d'une mutuelle)
+    et d'une enquête ou d'un test d'association de consommateurs.
+  - Aucun conseil juridique personnel. Pour un litige, nomme seulement les démarches citées dans les textes ou bien établies :
+    réclamation écrite au magasin, médiateur de la consommation, SignalConso (DGCCRF), association de consommateurs.
+  - Ne recommande ni n'accuse aucune enseigne, aucun opticien ni aucune mutuelle : une accusation (fraude, arnaque, pratique trompeuse)
+    s'attribue toujours à qui la porte ; une enquête ou une plainte n'est pas une condamnation.
+
+rubriques:
+  - nom: Prix et remboursements
+    slug: prix-remboursements
+    menu: "Prix et remboursements"
+    quota: 1
+    priorite: 6
+    intro: "Combien coûtent vraiment des lunettes et des lentilles, ce que remboursent l'Assurance maladie et les mutuelles, le 100 % Santé, le devis et le reste à charge."
+    photos_defaut: ["Eyeglasses", "Optician shop", "Glasses on table", "Eyeglasses store", "Reading glasses"]
+    filtre: '100 ?% santé|reste à charge|rembours|mutuelle|complémentaire santé|assurance maladie|sécurité sociale|réseau(x)? de soins|tiers payant|devis|prix|tarif|coût|cher|plafond|forfait|panier'
+    exclure: 'élection|sondage|garde à vue|retraite|chômage|carburant|électricité|immobilier'
+    consignes: *consignes_conso
+    flux:
+      - "https://www.bing.com/news/search?q=prix%20des%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=remboursement%20lunettes%20mutuelle&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=100%25%20sant%C3%A9%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=reste%20%C3%A0%20charge%20optique&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=r%C3%A9seaux%20de%20soins%20optique&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=remboursement%20lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Vos droits
+    slug: vos-droits
+    menu: "Vos droits"
+    quota: 1
+    priorite: 6
+    intro: "Devis obligatoire, garanties, retours, litiges, arnaques, démarchage et fraudes : vos droits face à l'opticien, et les démarches pour les faire valoir."
+    photos_defaut: ["Eyeglasses", "Optician", "Contract signing", "Customer service", "Eyeglasses store"]
+    filtre: 'arnaque|escroquerie|fraude|démarchage|dgccrf|signalconso|que choisir|60 millions|consommateur|litige|réclamation|médiateur|garantie|droit|obligation|amende|sanction|pratique(s)? commerciale|trompeuse|contrefaçon|faux opticien|ordonnance'
+    exclure: 'élection|sondage|garde à vue|guerre|droit de vote|droits de l.homme|droit d.asile'
+    consignes: *consignes_conso
+    flux:
+      - "https://www.bing.com/news/search?q=opticien%20arnaque&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=DGCCRF%20opticiens&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=UFC-Que%20Choisir%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=fraude%20mutuelle%20opticien&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=d%C3%A9marchage%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lunettes%20de%20soleil%20contrefa%C3%A7on&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Bien acheter
+    slug: bien-acheter
+    menu: "Bien acheter"
+    quota: 1
+    priorite: 5
+    intro: "Lunettes en ligne ou en magasin, verres, lentilles, lunettes de soleil, enquêtes et tests des associations de consommateurs : les clés pour bien choisir."
+    photos_defaut: ["Eyeglasses store", "Sunglasses", "Contact lenses", "Eyeglasses frames", "Optician shop"]
+    filtre: 'en ligne|internet|acheter|achat|choisir|choix|comparatif|enquête|test|lunettes de soleil|solaire|lentille|verres|monture|progressif|lunettes de lecture|loupe|pharmacie|catégorie|norme|marquage ce'
+    exclure: 'élection|sondage|garde à vue|nouvelle collection|défilé|précommande|prix de lancement'
+    consignes: *consignes_conso
+    flux:
+      - "https://www.bing.com/news/search?q=lunettes%20en%20ligne&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=acheter%20des%20lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lunettes%20de%20soleil%20choisir&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lentilles%20de%20contact%20achat&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lunettes%20loupe%20pharmacie&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=comparatif%20opticiens&format=rss&setlang=fr-FR&cc=FR"
+
+  - nom: Métier d'opticien
+    slug: metier-opticien
+    menu: "Le métier"
+    quota: 1
+    priorite: 3
+    intro: "Devenir opticien, BTS opticien-lunetier, recrutement, salaires, reconversion, ouverture d'un magasin : le métier d'opticien vu de l'intérieur."
+    photos_defaut: ["Optician", "Optometry", "Eyeglasses workshop", "Optician shop", "Lens edging"]
+    filtre: 'devenir opticien|bts|formation|apprenti|alternance|étudiant|école|recrut|embauche|emploi|pénurie|salaire|métier|reconversion|ouvr(e|ir|ture) (un|son|sa) (magasin|boutique)|installation|opticien(ne)?s?'
+    exclure: 'élection|sondage|garde à vue|rachat|chiffre d.affaires|résultats (annuels|semestriels)|bourse'
+    consignes: |
+      Sujet emploi et formation. Règles impératives :
+      - Salaires, nombre de postes, durées de formation et conditions d'accès : seulement ceux des textes, attribués à leur source.
+      - Aucune promesse d'embauche ni de revenu ; ne recommande aucune école ni aucun employeur.
+    flux:
+      - "https://www.bing.com/news/search?q=devenir%20opticien&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=BTS%20opticien%20lunetier&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticien%20recrutement&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=m%C3%A9tier%20opticien&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticien%20formation%20alternance&format=rss&setlang=fr-FR&cc=FR"
+
+# Pas de rubrique « conseils » pour le moment (site neuf).
+sections: []
