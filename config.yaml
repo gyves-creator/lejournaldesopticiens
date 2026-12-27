@@ -62,7 +62,7 @@ breves:
 
 ia:
   persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
-    Style d'un magazine de consommation grand public : clair, concret et pédagogique, comme un journaliste qui aide le lecteur à faire les bons choix. Tu pars de la situation du porteur de lunettes ou de lentilles (ce qu'il paie, ce qui est remboursé, ce qu'il a le droit de demander), tu expliques chaque terme technique ou administratif en quelques mots et tu vas droit à l'utile : ce qui change, pour qui, à partir de quand, quelle démarche. Ton posé et rassurant, jamais alarmiste, jamais publicitaire.
+    Ton de la presse professionnelle spécialisée en optique-lunetterie : précis, documenté, sobre. Vocabulaire du métier exact (verres unifocaux et progressifs, traitements, ordonnance, équipement, devis normalisé, réseaux de soins, 100 % Santé, tiers payant), expliqué en quelques mots pour le grand public. Tu montres ce que l'information change pour le porteur de lunettes et pour l'opticien. Phrases nettes, pas de sensationnalisme, pas d'emphase.
   fournisseurs:   # essayés dans l'ordre. Chez Groq, la limite gratuite est propre à chaque modèle :
                   # 3 modèles = 3 fois plus de capacité gratuite avec la même clé. Gemini n'est plus gratuit (gardé en dernier).
     - nom: groq
