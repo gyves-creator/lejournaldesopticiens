@@ -28,14 +28,15 @@ site:
   responsables: []               # À COMPLÉTER si besoin (nom + lien), comme sur vos autres sites
 
 publication:
-  articles_par_jour: 3    # démarrage prudent (la limite gratuite de Groq est partagée avec vos autres sites)
-  max_par_passage: 3      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard
+  articles_par_jour: 4    # la limite gratuite de Groq est partagée avec vos autres sites
+  max_par_passage: 4      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard
   heure_debut: 7
   heure_fin: 21
   creneaux:
     8: 1
-    12: 1
-    17: 1
+    11: 1
+    14: 1
+    18: 1
   fenetre_heures: 48
   mots_min: 250
   matiere_min: 400
