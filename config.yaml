@@ -20,7 +20,7 @@ site:
   adsense_emplacements:
     article_haut: ""
     article_bas: ""
-  ga4: "GTM-NQ84BNGJ"           # Google Tag Manager (le conteneur GTM contient la balise Google Analytics 4)
+  ga4: "G-MYPL9EMXF9"            # Google Analytics 4 (flux Web « Le Journal des Opticiens »)
   contact: "contact@lejournaldesopticiens.fr"   # À CRÉER : adresse e-mail (offre Zimbra du domaine)
   directeur_publication: "Françis Gaubert"      # À CONFIRMER (repris d'Opticeum)
   url_mentions: "/mentions-legales"
