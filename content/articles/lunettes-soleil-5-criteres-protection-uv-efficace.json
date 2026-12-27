@@ -1,0 +1,32 @@
+{
+  "slug": "lunettes-soleil-5-criteres-protection-uv-efficace",
+  "titre": "Lunettes de soleil : 5 critères pour une protection UV efficace",
+  "chapeau": "Même par temps couvert, les rayons UVA et UVB atteignent les yeux. L’article détaille les points à vérifier lors de l’achat pour garantir une filtration adaptée.",
+  "corps": "Les lunettes de soleil ne se résument pas à une teinte sombre. Elles doivent d’abord filtrer les rayons ultraviolets (UVA et UVB) qui restent présents même sous un ciel nuageux. La différence entre des verres simplement teintés et des verres certifiés UV réside dans le niveau de filtration indiqué par le fabricant.\n\n## Protection UV et marquages obligatoires\n\nL’Organisation mondiale de la santé recommande des modèles enveloppants filtrant 99 % à 100 % des UVA et UVB, à associer si besoin d’un chapeau à larges bords. Le marquage CE, la notice et les mentions « UV 400 » ou « 100 % UV » permettent d’identifier le niveau de protection. La norme de référence pour les lunettes de soleil à usage général est la NF EN ISO 12312‑1.\n\n## Catégories de verres et usage recommandé\n\nLes filtres solaires sont classés de 0 à 4 selon la quantité de lumière visible transmise. La catégorie 2 convient à une luminosité moyenne, la catégorie 3 à un fort ensoleillement (bord de mer, montagne) et la catégorie 4 à une luminosité exceptionnelle, mais elle est interdite pour la conduite. Le niveau de catégorie indique la protection contre l’éblouissement, mais ne remplace pas la vérification de la filtration UV.\n\n## Confort, forme et entretien\n\nUne monture bien ajustée doit rester en place, ne pas pincer le nez et couvrir suffisamment le contour des yeux, surtout à la plage, sur la neige ou lors d’activités nautiques. Les verres polarisants atténuent les reflets, mais la polarisation ne garantit pas à elle‑seule une protection UV. Pour prolonger la durée de vie des lunettes, il convient de les nettoyer avec une solution adaptée et un chiffon non abrasif, puis de les ranger dans un étui rigide. En cas de détérioration du verre ou de la monture, un contrôle chez l’opticien est recommandé avant de poursuivre leur utilisation.",
+  "mots_cles": [
+    "lunettes de soleil",
+    "protection UV",
+    "catégorie verres",
+    "marquage CE",
+    "norme NF EN ISO 12312-1"
+  ],
+  "rubrique": "bien-acheter",
+  "publie_le": "2026-12-27T15:22:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/B%26W_girl_portrait_with_sunglasses.jpg/1280px-B%26W_girl_portrait_with_sunglasses.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hamed Saber",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%26W_girl_portrait_with_sunglasses.jpg",
+    "legende": "Iranian girl using sunglasses in northern mounts of Tehran.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "icon-icon",
+      "titre": "Bien Choisir Ses Lunettes De Soleil Pour Protéger Ses Yeux",
+      "url": "https://www.icon-icon.com/bien-choisir-ses-lunettes-de-soleil-pour-proteger-ses-yeux/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

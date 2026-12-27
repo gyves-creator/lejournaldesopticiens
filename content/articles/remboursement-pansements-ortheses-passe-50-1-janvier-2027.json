@@ -1,0 +1,33 @@
+{
+  "slug": "remboursement-pansements-ortheses-passe-50-1-janvier-2027",
+  "titre": "Remboursement des pansements et orthèses passe à 50 % dès le 1 janvier 2027",
+  "chapeau": "À compter du 1er janvier 2027, la Sécurité sociale ne prendra plus en charge que 50 % du tarif de référence des pansements, orthèses et appareils loués pour le domicile, contre 60 % jusqu’au 31 décembre 2026. Un arrêté du 18 décembre 2026, détaillé sur Ameli.fr le 21 décembre, fixe les nouvelles règles de partage.",
+  "corps": "## Nouveau taux de prise en charge\nLa Sécurité sociale appliquera désormais 50 % du tarif de référence fixé par l’Assurance maladie pour les pansements, orthèses et appareils loués à domicile. Jusqu’au 31 décembre 2026, le taux était de 60 %. Le calcul s’effectue sur le tarif de référence, et non sur le prix de vente affiché. Ainsi, pour un produit dont la base vaut 100 €, la part publique passe de 60 € à 50 €, le reste constituant le ticket modérateur.\n\n## Rôle de la complémentaire santé\nAvec un contrat dit « responsable », la mutuelle doit couvrir la différence entre le tarif de référence et le ticket modérateur. Sans cette prise en charge, l’assuré paie les 50 € de ticket modérateur, contre 40 € auparavant. Si le prix de vente dépasse le tarif de référence, le dépassement n’est pris en charge que par une garantie prévue au contrat. Par exemple, une orthèse facturée 130 € pour une base de 100 € génère un dépassement de 30 € qui reste à la charge du patient, sauf garantie complémentaire.\n\n## Application selon la date de remise ou de location\nLe taux de 2026 reste applicable tant que le dispositif est remis avant le 1er janvier 2027. Un article retiré après cette date doit être facturé au nouveau taux, même si l’ordonnance date de décembre. Pour la location, chaque période facturée (semaine, mois, trimestre) est rattachée à son premier jour. Une période ouverte le 15 décembre et clôturée en janvier conserve le taux de 2026 ; la période suivante, débutant en janvier, passe au taux de 2027.\n\n## Exceptions et dispositifs préservés\nLes patients en affection de longue durée (ALD) conservent une prise en charge totale pour le matériel lié à leur pathologie. Les bénéficiaires de la Complémentaire santé solidaire ou de l’aide médicale de l’État ne voient pas leur reste à charge augmenter. Les équipements du panier « 100 % Santé », les véhicules adaptés aux personnes handicapées et les prothèses faciales, oculaires ou orthoprothèses sont également exclus de la hausse.\n\nDeux régimes particuliers maintiennent des taux différents : en Alsace‑Moselle, l’assuré paie 20 % et la Sécurité sociale 80 %; pour les clercs et employés de notaires, la répartition est de 25 % pour l’assuré et 75 % pour la Sécurité sociale. Les protections périodiques réutilisables conservent une participation de 40 % de l’assuré.\n\n## Optique et aides auditives\nLes lunettes livrées avant le 31 décembre 2026 restent soumises à l’ancien taux. Celles retirées en janvier nécessitent un nouveau devis de l’opticien. Pour les aides auditives, le devis signé après la période d’essai et avant la fin de l’année garde les conditions de 2026 ; si la signature intervient en 2027, l’audioprothésiste doit fournir un second devis conforme au nouveau taux. L’essai, d’une durée minimale de 30 jours, peut se poursuivre normalement.",
+  "mots_cles": [
+    "remboursement",
+    "pansements",
+    "orthèses",
+    "ticket modérateur",
+    "mutuelle"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2026-12-27T15:22:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2023_Okulary_korekcyjne.jpg/1280px-2023_Okulary_korekcyjne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacek Halicki",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg",
+    "legende": "Glasses",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:2023 Okulary korekcyjne.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Pansements et orthèses : remboursement abaissé à 50 % au 1er janvier 2027",
+      "url": "https://stephanelarue.com/pansements-et-ortheses-remboursement-abaisse-a-50-au-1er-janvier-2027/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
