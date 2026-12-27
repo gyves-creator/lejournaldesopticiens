@@ -104,7 +104,7 @@ rubriques:
     priorite: 6
     intro: "Combien coûtent vraiment des lunettes et des lentilles, ce que remboursent l'Assurance maladie et les mutuelles, le 100 % Santé, le devis et le reste à charge."
     photos_defaut: ["Eyeglasses", "Optician shop", "Glasses on table", "Eyeglasses store", "Reading glasses"]
-    filtre: '100 ?% santé|reste à charge|rembours|mutuelle|complémentaire santé|assurance maladie|sécurité sociale|réseau(x)? de soins|tiers payant|devis|prix|tarif|coût|cher|plafond|forfait|panier'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteur|progressif|unifocal)|monture|ophtalm|vue))(?=.*(100 ?% santé|reste à charge|rembours|mutuelle|complémentaire santé|assurance maladie|sécurité sociale|réseau(x)? de soins|tiers payant|devis|prix|tarif|coût|cher|plafond|forfait|panier))'
     exclure: 'élection|sondage|garde à vue|retraite|chômage|carburant|électricité|immobilier'
     consignes: *consignes_conso
     flux:
@@ -122,7 +122,7 @@ rubriques:
     priorite: 6
     intro: "Devis obligatoire, garanties, retours, litiges, arnaques, démarchage et fraudes : vos droits face à l'opticien, et les démarches pour les faire valoir."
     photos_defaut: ["Eyeglasses", "Optician", "Contract signing", "Customer service", "Eyeglasses store"]
-    filtre: 'arnaque|escroquerie|fraude|démarchage|dgccrf|signalconso|que choisir|60 millions|consommateur|litige|réclamation|médiateur|garantie|droit|obligation|amende|sanction|pratique(s)? commerciale|trompeuse|contrefaçon|faux opticien|ordonnance'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteur|progressif|unifocal)|monture|ophtalm|vue))(?=.*(arnaque|escroquerie|fraude|démarchage|dgccrf|signalconso|que choisir|60 millions|consommateur|litige|réclamation|médiateur|garantie|droit|obligation|amende|sanction|pratique(s)? commerciale|trompeuse|contrefaçon|faux opticien|ordonnance))'
     exclure: 'élection|sondage|garde à vue|guerre|droit de vote|droits de l.homme|droit d.asile'
     consignes: *consignes_conso
     flux:
