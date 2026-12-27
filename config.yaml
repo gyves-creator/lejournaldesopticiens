@@ -7,9 +7,9 @@
 
 site:
   nom: "Le Journal des Opticiens"   # nom affiché partout (pages fixes comprises, via {{nom}})
-  slogan: "Lunettes, lentilles, opticiens : tout ce qu'il faut savoir avant d'acheter"
-  titre_accueil: "Le Journal des Opticiens : prix, remboursements, droits"
-  description_accueil: "Prix des lunettes, 100 % Santé, mutuelles, devis, achats en ligne, arnaques et litiges, métier d'opticien : l'actualité utile aux porteurs de lunettes et de lentilles, chaque jour."
+  slogan: "Tout savoir avant de passer chez l'opticien"
+  titre_accueil: "Le Journal des Opticiens : l'info des porteurs de lunettes"
+  description_accueil: "Avant de passer chez l'opticien, découvrez ce que vous paierez vraiment, ce qui vous sera remboursé et les droits qui vous protègent en cas de litige."
   domaine: "www.lejournaldesopticiens.fr"   # adresse officielle (la version sans www y est redirigée)
   langue: "fr"
   fuseau: "Europe/Paris"
