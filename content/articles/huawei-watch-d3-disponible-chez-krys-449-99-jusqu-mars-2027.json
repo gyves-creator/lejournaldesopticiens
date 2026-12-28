@@ -1,0 +1,32 @@
+{
+  "slug": "huawei-watch-d3-disponible-chez-krys-449-99-jusqu-mars-2027",
+  "titre": "Huawei Watch D3 disponible chez Krys à 449,99 € jusqu’à mars 2027",
+  "chapeau": "La montre connectée Huawei Watch D3, capable de mesurer la pression artérielle, est proposée dans sept points de vente Krys jusqu’à la mi‑mars 2027. Le prix public conseillé est de 449,99 €, avec un accompagnement d’environ 40 minutes par l’opticien.",
+  "corps": "## Vente limitée et tarif conseillé\nLa gamme Huawei Watch D3, qui intègre un brassard gonflable pour la mesure de la tension, est commercialisée dans sept magasins Krys et Le Collectif des Lunetiers jusqu’à la mi‑mars 2027. Le prix public conseillé indiqué par le groupe est de 449,99 €.\n\n## Dispositif médical certifié\nLe dispositif de mesure de la pression artérielle possède le marquage CE (CE 0197) et répond à la norme clinique ISO 81060‑2, ce qui le classe comme dispositif médical. En plus de la tension, la montre suit onze indicateurs de santé, dont l’électrocardiogramme (ECG) et la saturation en oxygène (SpO₂).\n\n## Rôle de l’opticien\nDans le cadre du test, chaque client bénéficie d’un entretien d’une durée moyenne supérieure à 40 minutes. L’opticien conseille sur le choix de la montre, aide à la prise en main, explique les relevés et oriente le porteur vers son médecin traitant ou un cardiologue en cas de valeurs inhabituelles. Le groupe précise que la montre constitue un outil de suivi et d’alerte, et non un dispositif de diagnostic.\n\nSelon le directeur des ventes France de Huawei, l’hypertension touche un adulte sur trois en France, soit environ 17 millions de personnes, dont plus de 6 millions ne seraient pas au courant de leur état. Le pilote vise à affiner le parcours client, former les équipes et mesurer l’intérêt des usagers pour la santé connectée avant un éventuel déploiement plus large.",
+  "mots_cles": [
+    "Huawei Watch D3",
+    "Krys",
+    "pression artérielle",
+    "dispositif médical"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2026-12-28T10:23:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dining_setup_at_a_restaurant_with_glasses_and_utensils_on_tables.jpg/1280px-Dining_setup_at_a_restaurant_with_glasses_and_utensils_on_tables.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dining_setup_at_a_restaurant_with_glasses_and_utensils_on_tables.jpg",
+    "legende": "Two tables are set for dining in a restaurant. Each table has wine glasses, forks, napkins, and placemats. The setting is ready for guests at night.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Dining setup at a restaurant with glasses and utensils on tables.jpg"
+  },
+  "sources": [
+    {
+      "media": "lecafedugeek",
+      "titre": "HUAWEI WATCH D3 : la montre qui mesure la tension arrive chez 7 opticiens Krys",
+      "url": "https://lecafedugeek.fr/huawei-watch-d3-krys-opticien/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
