@@ -1,0 +1,31 @@
+{
+  "slug": "android-xr-google-trois-appareils-trois-tarifs",
+  "titre": "Android XR de Google : trois appareils, trois tarifs",
+  "chapeau": "Google relance le marché des portables connectés aux États-Unis avec Android XR, une plateforme qui regroupe un casque VR, des lunettes filaires à écran virtuel et des montures intelligentes. Les trois solutions affichent des prix compris entre 395 $ et 1 800 $, selon leurs fonctions et leurs accessoires.",
+  "corps": "## Un casque VR complet mais onéreux\nLe Samsung Galaxy XR, présenté comme un casque de réalité virtuelle (VR) complet, recouvre entièrement les yeux. Son poids s’élève à 545 g, auquel s’ajoute un pack batterie de 302 g, totalisant plus d’un kilogramme. La batterie externe, connectée par câble, assure jusqu’à 2,5 heure de lecture vidéo. Le prix de vente indiqué est de 1 799,99 $, le plaçant hors de la fourchette de prix habituelle des consommateurs grand public.\n\n## Des lunettes filaires avec écran virtuel\nLes Xreal Aura sont des lunettes filaires qui projettent un écran virtuel devant l’utilisateur. Elles offrent un champ de vision de 70 degrés et conservent une netteté même en plein soleil. Le poids sur le visage est de 95 g, tandis qu’un petit boîtier (puck) contient une batterie de 4 455 mAh, un processeur Snapdragon et un pavé tactile. Les modèles sont commercialisés à 1 099 $ (12 GB/256 GB) ou 1 299 $ (16 GB/512 GB) jusqu’à la fin 2026, avant une hausse à 1 279 $ et 1 499 $ respectivement.\n\n## Montures intelligentes sans écran intégré\nGoogle propose enfin des montures dites « Intelligent Eyewear » qui ne comportent aucun écran. Elles intègrent l’assistant vocal Gemini, capable d’écouter, de voir et de répondre. Les modèles Warby Parker débutent à 395 $, tandis que les versions signées Gentle Monster commencent à 449 $. Leur poids est d’environ 41 g et l’autonomie atteint neuf heures de fonctionnement, le boîtier de charge permettant jusqu’à sept recharges complètes.\n\nCes trois catégories illustrent la diversification de la stratégie d’Android XR, qui vise à couvrir à la fois les usages immersifs (VR), les besoins de productivité sur grand écran (lunettes filaires) et les fonctions d’assistance quotidienne (montures intelligentes). Chaque offre se différencie nettement par le poids, la durée d’autonomie et le prix, offrant ainsi aux consommateurs plusieurs points d’entrée selon leurs attentes et leur budget.",
+  "mots_cles": [
+    "Android XR",
+    "lunettes intelligentes",
+    "casque VR",
+    "prix"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T17:38:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asoundd",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Googleplex_HQ_(cropped).jpg",
+    "legende": "Googleplex Headquarters, Mountain View, US",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Engadget",
+      "titre": "Android XR is more than just headsets and glasses",
+      "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
