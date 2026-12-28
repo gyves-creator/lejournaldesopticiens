@@ -59,7 +59,7 @@ breves:
   max_par_jour: 10        # démarrage prudent
   heure_debut: 6
   heure_fin: 21
-  fenetre_heures: 36
+  fenetre_heures: 72   # 3 jours : l'actualité de l'optique est peu abondante
 
 ia:
   persona: >-   # style d'écriture du site (ton et construction des phrases ; les règles de rédaction restent prioritaires)
