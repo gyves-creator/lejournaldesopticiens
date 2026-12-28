@@ -1,0 +1,33 @@
+{
+  "slug": "detaillants-neerlandais-retirent-lunettes-ia-meta-apres-interdiction",
+  "titre": "Les détaillants néerlandais retirent les lunettes IA de Meta après interdiction judiciaire",
+  "chapeau": "Suite à la décision du tribunal d'Amsterdam, les enseignes Pearle, GrandOptical et Bol ont cessé la vente des lunettes intelligentes de Meta aux Pays‑Bas. La société mère, EssilorLuxottica, voit ainsi son produit suspendu sur le marché néerlandais, tandis que Meta prépare un appel.",
+  "corps": "## Retrait immédiat des points de vente néerlandais\nLes chaînes Pearle, GrandOptical et le site Bol ont annoncé, respectivement lundi, la suspension de la commercialisation des lunettes à intelligence artificielle développées par Meta. Cette décision fait suite à l’interdiction prononcée par le tribunal d’Amsterdam, qui a jugé que le dispositif porte atteinte à la vie privée.\n\n## Motifs de l’interdiction judiciaire\nLes lunettes intelligentes de Meta permettent à leurs utilisateurs de capturer photos et vidéos de façon discrète. Le juge a estimé que ces capacités constituent une violation du droit à la vie privée, justifiant ainsi le bannissement de la vente sur le territoire néerlandais. Meta a indiqué qu’elle conteste le jugement et qu’elle fera appel.\n\n## Réactions précédentes des distributeurs\nAvant cette interdiction, la chaîne d’optique Hans Anders avait déjà retiré le même produit de ses magasins aux Pays‑Bas et en Belgique en octobre, invoquant la polémique autour de la protection des données personnelles. Les détaillants actuels ont suivi le même principe, retirant le produit de leurs rayons physiques et de leurs boutiques en ligne jusqu’à nouvel ordre.\n\nEssilorLuxottica, qui a co‑développé les lunettes avec Meta, voit son produit momentanément indisponible sur le marché néerlandais. La suspension pourrait s’étendre si la décision judiciaire est confirmée en appel, affectant la distribution du dispositif dans d’autres pays européens.",
+  "mots_cles": [
+    "lunettes intelligentes",
+    "Meta",
+    "EssilorLuxottica",
+    "tribunal d'Amsterdam",
+    "vie privée"
+  ],
+  "rubrique": "bien-acheter",
+  "publie_le": "2026-12-28T14:38:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Warby_Parker_eyeglasses_retail_store_interior_at_Washington_Union_Station.jpg/1280px-Warby_Parker_eyeglasses_retail_store_interior_at_Washington_Union_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warby_Parker_eyeglasses_retail_store_interior_at_Washington_Union_Station.jpg",
+    "legende": "Warby Parker eyeglasses retail store interior at Washington Union Station",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Warby Parker eyeglasses retail store interior at Washington Union Station.jpg"
+  },
+  "sources": [
+    {
+      "media": "RetailDetail BE",
+      "titre": "Les détaillants néerlandais cessent la vente des lunettes IA de Meta",
+      "url": "https://www.retaildetail.be/fr/news/beaute-soins/les-detaillants-neerlandais-cessent-la-vente-des-lunettes-de-realite-virtuelle-meta/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
