@@ -104,7 +104,7 @@ rubriques:
     priorite: 6
     intro: "Combien coûtent vraiment des lunettes et des lentilles, ce que remboursent l'Assurance maladie et les mutuelles, le 100 % Santé, le devis et le reste à charge."
     photos_defaut: ["Eyeglasses", "Optician shop", "Glasses on table", "Eyeglasses store", "Reading glasses"]
-    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteur|progressif|unifocal)|monture|ophtalm|vue))(?=.*(100 ?% santé|reste à charge|rembours|mutuelle|complémentaire santé|assurance maladie|sécurité sociale|réseau(x)? de soins|tiers payant|devis|prix|tarif|coût|cher|plafond|forfait|panier))'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteurs?|progressifs?|unifocaux?)|monture|ophtalm|myop|presbyt|astigmat))(?=.*(100 ?% santé|reste à charge|rembours|mutuelle|complémentaire santé|assurance maladie|sécurité sociale|réseau(x)? de soins|tiers payant|devis|prix|tarif|coût|cher|plafond|forfait|panier))'
     exclure: 'élection|sondage|garde à vue|retraite|chômage|carburant|électricité|immobilier'
     consignes: *consignes_conso
     flux:
@@ -118,9 +118,6 @@ rubriques:
       - "https://www.bing.com/news/search?q=opticiens&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lunettes%20mutuelle&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=optique%20remboursement&format=rss&setlang=fr-FR&cc=FR"
-      - "https://news.google.com/rss/search?q=lunettes%20remboursement%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=100%25%20sant%C3%A9%20optique%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=mutuelle%20optique%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Vos droits
     slug: vos-droits
@@ -129,7 +126,7 @@ rubriques:
     priorite: 6
     intro: "Devis obligatoire, garanties, retours, litiges, arnaques, démarchage et fraudes : vos droits face à l'opticien, et les démarches pour les faire valoir."
     photos_defaut: ["Eyeglasses", "Optician", "Contract signing", "Customer service", "Eyeglasses store"]
-    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteur|progressif|unifocal)|monture|ophtalm|vue))(?=.*(arnaque|escroquerie|fraude|démarchage|dgccrf|signalconso|que choisir|60 millions|consommateur|litige|réclamation|médiateur|garantie|droit|obligation|amende|sanction|pratique(s)? commerciale|trompeuse|contrefaçon|faux opticien|ordonnance))'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteurs?|progressifs?|unifocaux?)|monture|ophtalm|myop|presbyt|astigmat))(?=.*(arnaque|escroquerie|fraude|démarchage|dgccrf|signalconso|que choisir|60 millions|consommateur|litige|réclamation|médiateur|garantie|droit|obligation|amende|sanction|pratique(s)? commerciale|trompeuse|contrefaçon|faux opticien|ordonnance))'
     exclure: 'élection|sondage|garde à vue|guerre|droit de vote|droits de l.homme|droit d.asile'
     consignes: *consignes_conso
     flux:
@@ -142,9 +139,6 @@ rubriques:
       - "https://www.bing.com/news/search?q=opticiens%20DGCCRF&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=opticien%20fraude&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=optique%20escroquerie&format=rss&setlang=fr-FR&cc=FR"
-      - "https://news.google.com/rss/search?q=opticien%20arnaque%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=opticiens%20fraude%20mutuelle%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=DGCCRF%20lunettes%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Bien acheter
     slug: bien-acheter
@@ -153,7 +147,7 @@ rubriques:
     priorite: 5
     intro: "Lunettes en ligne ou en magasin, verres, lentilles, lunettes de soleil, enquêtes et tests des associations de consommateurs : les clés pour bien choisir."
     photos_defaut: ["Eyeglasses store", "Sunglasses", "Contact lenses", "Eyeglasses frames", "Optician shop"]
-    filtre: 'en ligne|internet|acheter|achat|choisir|choix|comparatif|enquête|test|lunettes de soleil|solaire|lentille|verres|monture|progressif|lunettes de lecture|loupe|pharmacie|catégorie|norme|marquage ce'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteurs?|progressifs?|unifocaux?)|monture|ophtalm|myop|presbyt|astigmat))(?=.*(en ligne|internet|acheter|achat|choisir|choix|comparatif|enquête|test|lunettes de soleil|solaire|lentille|verres|monture|progressif|lunettes de lecture|loupe|pharmacie|catégorie|norme|marquage ce))'
     exclure: 'élection|sondage|garde à vue|nouvelle collection|défilé|précommande|prix de lancement'
     consignes: *consignes_conso
     flux:
@@ -166,9 +160,6 @@ rubriques:
       - "https://www.bing.com/news/search?q=lunettes&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=verres%20progressifs&format=rss&setlang=fr-FR&cc=FR"
-      - "https://news.google.com/rss/search?q=lunettes%20en%20ligne%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=lentilles%20de%20contact%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=lunettes%20de%20vue%20prix%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Métier d'opticien
     slug: metier-opticien
@@ -177,7 +168,7 @@ rubriques:
     priorite: 3
     intro: "Devenir opticien, BTS opticien-lunetier, recrutement, salaires, reconversion, ouverture d'un magasin : le métier d'opticien vu de l'intérieur."
     photos_defaut: ["Optician", "Optometry", "Eyeglasses workshop", "Optician shop", "Lens edging"]
-    filtre: 'devenir opticien|bts|formation|apprenti|alternance|étudiant|école|recrut|embauche|emploi|pénurie|salaire|métier|reconversion|ouvr(e|ir|ture) (un|son|sa) (magasin|boutique)|installation|opticien(ne)?s?'
+    filtre: '(?s)(?=.*(lunette|optique|opticien|lentille|verres? (correcteurs?|progressifs?|unifocaux?)|monture|ophtalm|myop|presbyt|astigmat))(?=.*(devenir opticien|bts|formation|apprenti|alternance|étudiant|école|recrut|embauche|emploi|pénurie|salaire|métier|reconversion|ouvr(e|ir|ture) (un|son|sa) (magasin|boutique)|installation|opticien(ne)?s?))'
     exclure: 'élection|sondage|garde à vue|rachat|chiffre d.affaires|résultats (annuels|semestriels)|bourse'
     consignes: |
       Sujet emploi et formation. Règles impératives :
@@ -192,9 +183,6 @@ rubriques:
       - "https://www.bing.com/news/search?q=opticienne&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=magasin%20d%27optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=enseigne%20optique&format=rss&setlang=fr-FR&cc=FR"
-      - "https://news.google.com/rss/search?q=opticien%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=m%C3%A9tier%20opticien%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
-      - "https://news.google.com/rss/search?q=magasin%20optique%20ouverture%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
 # Pas de rubrique « conseils » pour le moment (site neuf).
 sections: []
