@@ -1,0 +1,33 @@
+{
+  "slug": "specsavers-brownhills-cree-27-packs-hiver-abri",
+  "titre": "Specsavers Brownhills crée 27 packs d’hiver pour les sans‑abri",
+  "chapeau": "Au Royaume‑Uni, le magasin Specsavers de Brownhills a distribué 27 colis d’hiver aux personnes sans domicile. L’initiative inclut également une collecte de plus de 200 £ pour la banque alimentaire locale The Lamp.",
+  "corps": "## Des packs d’hiver pour les personnes sans domicile\nLe magasin Specsavers de Brownhills, au Royaume‑Uni, a assemblé 27 colis contenant des bonnets, des gants, un carnet et un stylo. Chaque paquet comprend aussi une notice présentant le programme Charity VIP, qui propose des soins gratuits de la vue et de l’audition aux personnes en situation d’itinérance. Ce dispositif est disponible dans l’ensemble des magasins Specsavers du Royaume‑Uni et de la République d’Irlande tout au long de l’année, afin de faciliter l’accès aux soins de base.\n\n## Soutien à la banque alimentaire locale\nParallèlement, l’équipe a organisé des jeux de Noël et une vente de pâtisseries, permettant de récolter plus de 200 £. Les fonds ont été utilisés pour acheter des denrées essentielles demandées par la banque alimentaire The Lamp. Le magasin a bénéficié du soutien du magasin de l’hospice de Birmingham, qui a fourni des bonnets et des écharpes supplémentaires.\n\n## Une démarche locale et solidaire\nLe magasin, détenu et géré localement, précise que cette action s’inscrit dans son engagement continu à soutenir la santé et le bien‑être de la communauté, notamment pour les personnes rencontrant des obstacles à l’accès aux soins de routine. Les personnes intéressées peuvent prendre rendez‑vous via le site dédié au programme Charity VIP ou contacter directement le magasin au 01543 363790.",
+  "mots_cles": [
+    "Specsavers",
+    "packs d'hiver",
+    "charité",
+    "sans-abri",
+    "banque alimentaire"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-28T10:47:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Specsavers%2C_Front_Street%2C_Acomb%2C_York_%2830th_November_2019%29.jpg/1280px-Specsavers%2C_Front_Street%2C_Acomb%2C_York_%2830th_November_2019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Mtaylor848",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Specsavers,_Front_Street,_Acomb,_York_(30th_November_2019).jpg",
+    "legende": "Specsavers, Front Street, Acomb, York, North Yorkshire. Taken on the afternoon of Saturday the 30th of November 2019.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Specsavers, Front Street, Acomb, York (30th November 2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "Express & Star",
+      "titre": "Local opticians provides food, comfort and free health care to those in need this winter",
+      "url": "https://www.expressandstar.com/your-world/local-opticians-provides-food-comfort-and-free-health-care-to-those-in-need-this-winter-9527211"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
