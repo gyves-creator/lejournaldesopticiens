@@ -100,7 +100,7 @@ rubriques:
   - nom: Prix et remboursements
     slug: prix-remboursements
     menu: "Prix et remboursements"
-    quota: 1
+    quota: 2
     priorite: 6
     intro: "Combien coûtent vraiment des lunettes et des lentilles, ce que remboursent l'Assurance maladie et les mutuelles, le 100 % Santé, le devis et le reste à charge."
     photos_defaut: ["Eyeglasses", "Optician shop", "Glasses on table", "Eyeglasses store", "Reading glasses"]
@@ -122,7 +122,7 @@ rubriques:
   - nom: Vos droits
     slug: vos-droits
     menu: "Vos droits"
-    quota: 1
+    quota: 2
     priorite: 6
     intro: "Devis obligatoire, garanties, retours, litiges, arnaques, démarchage et fraudes : vos droits face à l'opticien, et les démarches pour les faire valoir."
     photos_defaut: ["Eyeglasses", "Optician", "Contract signing", "Customer service", "Eyeglasses store"]
@@ -143,7 +143,7 @@ rubriques:
   - nom: Bien acheter
     slug: bien-acheter
     menu: "Bien acheter"
-    quota: 1
+    quota: 2
     priorite: 5
     intro: "Lunettes en ligne ou en magasin, verres, lentilles, lunettes de soleil, enquêtes et tests des associations de consommateurs : les clés pour bien choisir."
     photos_defaut: ["Eyeglasses store", "Sunglasses", "Contact lenses", "Eyeglasses frames", "Optician shop"]
@@ -164,7 +164,7 @@ rubriques:
   - nom: Métier d'opticien
     slug: metier-opticien
     menu: "Le métier"
-    quota: 1
+    quota: 2
     priorite: 3
     intro: "Devenir opticien, BTS opticien-lunetier, recrutement, salaires, reconversion, ouverture d'un magasin : le métier d'opticien vu de l'intérieur."
     photos_defaut: ["Optician", "Optometry", "Eyeglasses workshop", "Optician shop", "Lens edging"]
@@ -183,6 +183,33 @@ rubriques:
       - "https://www.bing.com/news/search?q=opticienne&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=magasin%20d%27optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=enseigne%20optique&format=rss&setlang=fr-FR&cc=FR"
+
+
+  - nom: International
+    slug: international
+    menu: "Ailleurs"
+    quota: 2
+    secours: true          # ne sert que si l'actualité française ne suffit pas à faire les 4 articles du jour
+    priorite: 0
+    intro: "Ce qui se passe chez les opticiens à l'étranger : prix, remboursements, achats en ligne, nouvelles règles, expliqué en français."
+    photos_defaut: ["Eyeglasses", "Optician shop", "Optometry", "Contact lenses", "Eyeglasses store"]
+    filtre: '(?s)(?=.*(glasses|eyeglasses|spectacles|eyewear|optician|optometr|contact lens|lenses|frames|eye test|eye exam|vision))(?=.*(price|cost|afford|insurance|coverage|reimburs|nhs|medicare|medicaid|online|buy|retail|store|shop|consumer|scam|fraud|recall|regulat|law|rule|ban|warning|survey|study|jobs|shortage|optician))'
+    exclure: 'stock|shares|nasdaq|earnings|dividend|deal of|coupon|black friday|best .* to buy|celebrity|sport|webinar|podcast|obituary|sponsored|smart glasses|ray-ban meta|augmented reality|\bvr\b|\bar glasses|telescope|binocular'
+    consignes: |
+      Les dépêches sont en anglais et concernent l'étranger. Règles impératives :
+      - Écris en français, avec une traduction fidèle : ne rajoute rien. Dis dès le chapeau dans quel pays cela se passe.
+      - Ne transpose jamais une règle, un prix ou un remboursement étranger à la France : ne dis rien de la France si les textes n'en parlent pas.
+      - Les prix restent dans leur devise d'origine (dollars, livres), sans conversion inventée.
+    flux:
+      - "https://www.bing.com/news/search?q=eyeglasses%20prices&format=rss&setlang=en-GB&cc=US"
+      - "https://www.bing.com/news/search?q=optician&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=opticians&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=contact%20lenses&format=rss&setlang=en-GB&cc=US"
+      - "https://www.bing.com/news/search?q=vision%20insurance%20glasses&format=rss&setlang=en-GB&cc=US"
+      - "https://www.bing.com/news/search?q=online%20glasses&format=rss&setlang=en-GB&cc=US"
+      - "https://www.bing.com/news/search?q=eye%20test%20optometrist&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=Specsavers&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=EssilorLuxottica%20glasses&format=rss&setlang=en-GB&cc=US"
 
 # Pas de rubrique « conseils » pour le moment (site neuf).
 sections: []
