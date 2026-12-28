@@ -107,6 +107,8 @@ def main(journal=print):
     for a in recents:
         a["_titres"] = [a["titre"]] + [s["titre"] for s in a.get("sources", [])]
     liens_utilises = set(lire_json(ETAT / "liens_utilises.json", []))
+    # sujets essayés en article mais trop pauvres pour en faire un : plus jamais en article, mais encore permis en brève
+    liens_rates = set(lire_json(ETAT / "liens_rates.json", []))
 
     secours = [r for r in cfg["rubriques"] if r.get("secours")]
     reguliers = [r for r in cfg["rubriques"] if not r.get("declenchement") and not r.get("secours")]
@@ -125,12 +127,12 @@ def main(journal=print):
             mini = cfg["publication"].get("matiere_min", 400)
             if sources.matiere(ev) < mini:
                 journal(f"   ✗ pas assez d'informations sur ce sujet ({sources.matiere(ev)} caractères), ignoré")
-                liens_utilises.update(d["lien"] for d in ev["depeches"] if d["lien"])
+                liens_rates.update(d["lien"] for d in ev["depeches"] if d["lien"])
                 return False
             if not any(len(d.get("texte", "")) > 150 for d in ev["depeches"]):
                 # règle de la rédaction : jamais d'article écrit à partir d'un simple titre
                 journal("   ✗ aucun article source n'a pu être lu, sujet ignoré")
-                liens_utilises.update(d["lien"] for d in ev["depeches"] if d["lien"])
+                liens_rates.update(d["lien"] for d in ev["depeches"] if d["lien"])
                 return False
             # seules les dépêches dont l'article a été lu servent à la rédaction et sont citées en sources
             # (un simple titre d'une autre dépêche ne doit jamais apporter un fait, ni mêler deux sujets)
@@ -213,7 +215,7 @@ def main(journal=print):
                     continue
                 journal(f"[{rub['nom']}] veille ({deja}/{rub['quota']})")
                 for ev in sources.regrouper(sources.collecter(rub, cfg["publication"]["fenetre_heures"], journal)):
-                    if not deja_traite(ev, recents, liens_utilises):
+                    if not deja_traite(ev, recents, liens_utilises | liens_rates):
                         ev["priorite"] = ev["score"] + (rub["quota"] - deja) * 1.5 + (rub.get("priorite", 0) if deja == 0 else 0)
                         if not any(d["lien"] and "news.google." not in d["lien"] for d in ev["depeches"]):
                             ev["priorite"] -= 50   # liens Google seulement : souvent illisibles, essayés en dernier
@@ -227,7 +229,7 @@ def main(journal=print):
                 break
             if par_rub.get(rub["slug"], 0) >= max_par_rub or du_jour(rub["slug"]) >= rub["quota"]:
                 continue
-            if deja_traite(ev, recents, liens_utilises):
+            if deja_traite(ev, recents, liens_utilises | liens_rates):
                 continue
             if publier(ev, rub):
                 par_rub[rub["slug"]] = par_rub.get(rub["slug"], 0) + 1
@@ -242,13 +244,13 @@ def main(journal=print):
                     journal(f"[{rub['nom']}] quota du jour atteint ({deja}/{rub['quota']})")
                     continue
                 for ev in sources.regrouper(sources.collecter(rub, cfg["publication"]["fenetre_heures"], journal)):
-                    if not deja_traite(ev, recents, liens_utilises) and not meme_noms_propres(ev, recents):
+                    if not deja_traite(ev, recents, liens_utilises | liens_rates) and not meme_noms_propres(ev, recents):
                         inter.append((ev, rub))
             inter.sort(key=lambda c: c[0]["score"], reverse=True)
             for ev, rub in inter:
                 if publies >= a_publier or du_jour(rub["slug"]) >= rub["quota"]:
                     break
-                if deja_traite(ev, recents, liens_utilises) or meme_noms_propres(ev, recents):
+                if deja_traite(ev, recents, liens_utilises | liens_rates) or meme_noms_propres(ev, recents):
                     continue
                 if publier(ev, rub):
                     publies += 1
@@ -270,7 +272,7 @@ def main(journal=print):
             important = re.compile(d.get("mots_importants", IMPORTANT_DEFAUT), re.I)
             fenetre = d.get("fenetre_rattrapage", 16) if rattrapage else cfg["publication"]["fenetre_heures"]
             evs = [ev for ev in sources.regrouper(sources.collecter(rub, fenetre, journal))
-                   if not deja_traite(ev, recents, liens_utilises)]
+                   if not deja_traite(ev, recents, liens_utilises | liens_rates)]
             if not rattrapage:
                 evs = [ev for ev in evs if age_heures(ev) <= d.get("fraicheur_heures", 4) and (
                     ev["nb_medias"] >= d.get("seuil_medias", 2)
@@ -302,6 +304,7 @@ def main(journal=print):
     sources.collecter = _collecter
 
     ecrire_json(ETAT / "liens_utilises.json", sorted(liens_utilises)[-3000:])
+    ecrire_json(ETAT / "liens_rates.json", sorted(liens_rates)[-3000:])
     journal(f"Terminé : {publies_total} article(s) publié(s).")
     return publies_total
 
