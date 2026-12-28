@@ -1,0 +1,33 @@
+{
+  "slug": "collecte-lunettes-usagees-prolongee-jusqu-28-decembre-2026",
+  "titre": "Collecte de lunettes usagées prolongée jusqu'au 28 décembre 2026",
+  "chapeau": "Harmonie Mutuelle et les magasins Écouter Voir prolongent jusqu'au 28 décembre leur campagne de collecte de lunettes et d'autres dispositifs médicaux. Depuis 2021, plus de 31 000 équipements ont été récupérés, avec la participation de plus de 200 entreprises et associations lors de cette sixième édition.",
+  "corps": "## Collecte prolongée jusqu'au 28 décembre\nHarmonie Mutuelle et le réseau de magasins Écouter Voir ont annoncé la poursuite de leur dispositif de récupération de lunettes usagées jusqu'au 28 décembre 2026. Les habitants peuvent déposer leurs montures inutilisées ou endommagées dans les points de collecte mis à disposition dans les agences Harmonie Mutuelle et les boutiques Écouter Voir. Les entreprises et les associations sont également invitées à installer des urnes de dépôt dans leurs locaux.\n\n## Statistiques et mobilisation\nDepuis le lancement de l’opération en 2021, plus de 31 000 dispositifs médicaux ont été récupérés, dont principalement des lunettes. La sixième édition mobilise plus de 200 entreprises et associations à l’échelle nationale, dont sept situées en région Sud. Cette dynamique permet de donner une seconde vie aux équipements tout en limitant le gaspillage.\n\n## Extension aux attelles et orthèses\nÀ partir de 2025, la collecte ne se limite plus aux lunettes : les attelles et les orthèses sont également acceptées. Le reconditionnement des lunettes est assuré par Écouter Voir, tandis que Redeem Médical prend en charge la remise à neuf des attelles et orthèses. Les deux partenaires interviennent pour garantir la conformité et la sécurité des produits remis en circulation.\n\n## Cadre réglementaire du reconditionnement\nLe secteur du réemploi est encadré par l’arrêté du 26 février 2026 et par la norme NF S97‑414:2026, qui définissent les exigences de qualité et de sécurité applicables aux dispositifs médicaux individuels remis en état. Selon ces textes, seules les entreprises et les centres certifiés peuvent réaliser les opérations de reconditionnement, assurant ainsi le respect des critères de sécurité pour les usagers.",
+  "mots_cles": [
+    "lunettes usagées",
+    "reconditionnement",
+    "Harmonie Mutuelle",
+    "Écouter Voir",
+    "dispositif médical"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2026-12-28T11:38:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hans_Anders_optician_shop%2C_Wetteren%2C_2024.jpg/1280px-Hans_Anders_optician_shop%2C_Wetteren%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DimiTalen",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans_Anders_optician_shop,_Wetteren,_2024.jpg",
+    "legende": "Hans Anders optician shop, Wetteren, 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hans Anders optician shop, Wetteren, 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Écho du Mardi",
+      "titre": "Avec Harmonie Mutuelle et Ecouter voir, les lunettes oubliées reprennent du service",
+      "url": "https://www.echodumardi.com/actualite/avec-harmonie-mutuelle-et-ecouter-voir-les-lunettes-oubliees-reprennent-du-service/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
