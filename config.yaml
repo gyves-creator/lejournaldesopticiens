@@ -114,6 +114,13 @@ rubriques:
       - "https://www.bing.com/news/search?q=reste%20%C3%A0%20charge%20optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=r%C3%A9seaux%20de%20soins%20optique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=remboursement%20lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticien&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticiens&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lunettes%20mutuelle&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=optique%20remboursement&format=rss&setlang=fr-FR&cc=FR"
+      - "https://news.google.com/rss/search?q=lunettes%20remboursement%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=100%25%20sant%C3%A9%20optique%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=mutuelle%20optique%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Vos droits
     slug: vos-droits
@@ -132,6 +139,12 @@ rubriques:
       - "https://www.bing.com/news/search?q=fraude%20mutuelle%20opticien&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=d%C3%A9marchage%20lunettes&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lunettes%20de%20soleil%20contrefa%C3%A7on&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticiens%20DGCCRF&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticien%20fraude&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=optique%20escroquerie&format=rss&setlang=fr-FR&cc=FR"
+      - "https://news.google.com/rss/search?q=opticien%20arnaque%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=opticiens%20fraude%20mutuelle%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=DGCCRF%20lunettes%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Bien acheter
     slug: bien-acheter
@@ -150,6 +163,12 @@ rubriques:
       - "https://www.bing.com/news/search?q=lentilles%20de%20contact%20achat&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=lunettes%20loupe%20pharmacie&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=comparatif%20opticiens&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lunettes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=lentilles%20de%20contact&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=verres%20progressifs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://news.google.com/rss/search?q=lunettes%20en%20ligne%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=lentilles%20de%20contact%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=lunettes%20de%20vue%20prix%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
   - nom: Métier d'opticien
     slug: metier-opticien
@@ -170,6 +189,12 @@ rubriques:
       - "https://www.bing.com/news/search?q=opticien%20recrutement&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=m%C3%A9tier%20opticien&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=opticien%20formation%20alternance&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=opticienne&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=magasin%20d%27optique&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=enseigne%20optique&format=rss&setlang=fr-FR&cc=FR"
+      - "https://news.google.com/rss/search?q=opticien%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=m%C3%A9tier%20opticien%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
+      - "https://news.google.com/rss/search?q=magasin%20optique%20ouverture%20when%3A7d&hl=fr&gl=FR&ceid=FR:fr"
 
 # Pas de rubrique « conseils » pour le moment (site neuf).
 sections: []
