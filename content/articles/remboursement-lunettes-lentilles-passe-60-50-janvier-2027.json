@@ -1,0 +1,31 @@
+{
+  "slug": "remboursement-lunettes-lentilles-passe-60-50-janvier-2027",
+  "titre": "Remboursement des lunettes et lentilles passe de 60 % à 50 % dès janvier 2027",
+  "chapeau": "À compter du 1er janvier 2027, l’Assurance maladie réduit le taux de prise en charge des lunettes et des lentilles remboursables. Le pourcentage passe de 60 % à 50 % de la base de remboursement, augmentant le reste à charge des porteurs.",
+  "corps": "## Baisse du taux de remboursement des lunettes et des lentilles\nDès le 1er janvier 2027, le taux de remboursement appliqué par la Sécurité sociale aux lunettes et aux lentilles remboursables diminue de 60 % à 50 % de la base de remboursement. La base correspond au tarif fixé par la convention entre les opticiens et l’Assurance maladie. Ainsi, pour une paire de lunettes facturée à 200 €, le montant remboursé passera de 120 € à 100 €, le porte‑malade devant assumer 100 € au lieu de 80 € auparavant. Cette mesure s’inscrit dans le même dispositif que les réductions annoncées pour d’autres soins.\n\nLe même arrêté publié au Journal officiel le 19 décembre précise que les réductions concernent également les médicaments jugés à faible service médical, les soins dentaires, les appareils auditifs et les transports médicaux. Par exemple, le remboursement des consultations dentaires passe de 60 % à 50 % du tarif conventionnel, et la participation de la Sécurité sociale aux appareils auditifs baisse de 40 € par appareil. Les franchises médicales restent appliquées : pour une boîte de Smecta à 4,99 €, le remboursement ne sera plus que 0,75 €, sauf exemption ou dépassement du plafond annuel.\n\n## Impact pour les assurés\nLe moindre taux de remboursement implique un reste à charge plus élevé pour les lunettes et les lentilles. Les assurés devront donc vérifier le montant de la base de remboursement lors de la demande de devis et prendre en compte la différence dans leur budget. En cas d’exemption de la franchise médicale ou de dépassement du plafond annuel, le remboursement pourra être complet, comme le prévoit la réglementation actuelle.",
+  "mots_cles": [
+    "remboursement lunettes",
+    "lentilles",
+    "Assurance maladie",
+    "base de remboursement"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2026-12-29T07:38:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lettre_assurance_maladie.png/1280px-Lettre_assurance_maladie.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Doudoulolita",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lettre_assurance_maladie.png",
+    "legende": "enveloppe assurance maladie (France), détourée",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Linternaute.com",
+      "titre": "Médicaments, dentiste, lunettes… Ces dépenses de santé seront moins bien remboursées dès le 1er janvier 2027",
+      "url": "https://www.linternaute.com/sante/id/11324107-article-changements-sante-2027/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
