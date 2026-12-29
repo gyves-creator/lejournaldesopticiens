@@ -297,7 +297,7 @@ def main(journal=print):
     # ── C. Brèves du fil (à chaque passage) ──
     try:
         rubs_breves = [r for r in reguliers if not en_silence_electoral(r, cfg)]
-        nb_breves = breves.passage(cfg, rubs_breves, recents, liens_utilises, journal)
+        nb_breves = breves.passage(cfg, rubs_breves, recents, liens_utilises, journal, secours=secours)
         journal(f"{nb_breves} brève(s) ajoutée(s) au fil.")
     except Exception as exc:  # une brève ratée ne doit jamais bloquer le site
         journal(f"Brèves : erreur {exc}")

@@ -22,6 +22,8 @@ Règles absolues :
 3. Ton factuel et neutre, aucune opinion. Si une seule source rapporte l'information, emploie le conditionnel.
 4. Titre : 70 caractères maximum, informatif, sans point final.
 5. Texte : 2 phrases, 45 mots maximum au total : commence par le fait concret (quoi, qui, où) ; pas de phrase sur les sources, pas de morale.
+6. Événement marqué « à l'étranger » (dépêches en anglais) : écris en français, nomme le pays dès la première phrase, garde les prix dans leur devise,
+   et ne transpose jamais une règle, un prix ou un remboursement étranger à la France.
 
 Réponds UNIQUEMENT avec un objet JSON valide :
 {"breves": [{"id": 1, "titre": "...", "texte": "..."}, ...]}"""
@@ -40,7 +42,7 @@ def breves_recentes(heures=36):
 def _ia(evenements, cfg, journal):
     lignes = []
     for i, ev in enumerate(evenements, 1):
-        lignes.append(f"=== Événement {i} ===")
+        lignes.append(f"=== Événement {i}{' (à l étranger, dépêches en anglais)' if ev.get('etranger') else ''} ===")
         for d in ev["depeches"][:5]:
             lignes.append(f"- {d['media']} : {d['titre']}. {d['resume'][:300]}")
     messages = [{"role": "system", "content": redaction.avec_persona(CONSIGNES, cfg)}, {"role": "user", "content": "\n".join(lignes)}]
@@ -56,7 +58,7 @@ def _ia(evenements, cfg, journal):
     return []
 
 
-def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None):
+def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None, secours=None):
     """Ajoute quelques brèves au fil. Renvoie le nombre de brèves publiées."""
     p = cfg.get("breves", {})
     nombre = nombre if nombre is not None else p.get("par_passage", 2)
@@ -80,21 +82,37 @@ def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None)
     deja = breves_recentes()
     titres_deja = [b["titre"] for b in deja] + [t for b in deja for t in b.get("titres_sources", [])]
     candidats = []
-    for rub in rubriques:
-        for ev in sources.regrouper(sources.collecter(rub, p.get("fenetre_heures", 4), journal)):
-            if any(d["lien"] in liens_utilises for d in ev["depeches"] if d["lien"]):
-                continue  # déjà traité en article
-            titres = [d["titre"] for d in ev["depeches"]]
-            if any(meme_sujet(t, x) for t in titres for x in titres_deja):
-                continue  # déjà en brève
-            if any(meme_sujet(t, x) for t in titres for a in recents for x in a.get("_titres", [])):
-                continue  # déjà un article récent sur le sujet
-            if not any(len(d.get("resume", "")) >= 80 for d in ev["depeches"]):
-                continue  # jamais de brève écrite à partir d'un simple titre
-            ev["rubrique"] = rub["slug"]
-            candidats.append(ev)
+
+    def chercher(rubs, etranger=False):
+        trouves = []
+        for rub in rubs:
+            for ev in sources.regrouper(sources.collecter(rub, p.get("fenetre_heures", 4), journal)):
+                if any(d["lien"] in liens_utilises for d in ev["depeches"] if d["lien"]):
+                    continue  # déjà traité en article
+                titres = [d["titre"] for d in ev["depeches"]]
+                if any(meme_sujet(t, x) for t in titres for x in titres_deja):
+                    continue  # déjà en brève
+                if any(meme_sujet(t, x) for t in titres for a in recents for x in a.get("_titres", [])):
+                    continue  # déjà un article récent sur le sujet
+                if not any(len(d.get("resume", "")) >= 80 for d in ev["depeches"]):
+                    continue  # jamais de brève écrite à partir d'un simple titre
+                ev["rubrique"] = rub["slug"]
+                ev["etranger"] = etranger
+                trouves.append(ev)
+        return trouves
+
+    candidats = chercher(rubriques)
+    # France d'abord : l'étranger ne complète que s'il manque des brèves françaises
+    if len(candidats) < nombre and secours:
+        etrangers = chercher(secours, etranger=True)
+        if etrangers:
+            journal(f"Brèves : actualité française insuffisante ({len(candidats)}/{nombre}), on complète avec l'international")
+            etrangers.sort(key=lambda e: (e["nb_medias"], e["score"]), reverse=True)
+            candidats.sort(key=lambda e: (e["nb_medias"], e["score"]), reverse=True)
+            candidats = candidats + etrangers
     # les sujets repris par le plus de médias d'abord, une seule brève par sujet
-    candidats.sort(key=lambda e: (e["nb_medias"], e["score"]), reverse=True)
+    if not any(c.get("etranger") for c in candidats):
+        candidats.sort(key=lambda e: (e["nb_medias"], e["score"]), reverse=True)
     choisis = []
     for ev in candidats:
         if not any(meme_sujet(ev["titre"], c["titre"]) for c in choisis):
