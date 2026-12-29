@@ -1,0 +1,33 @@
+{
+  "slug": "assurance-vision-vsp-retraites-etats-unis",
+  "titre": "Assurance vision VSP pour les retraités aux États‑Unis",
+  "chapeau": "Aux États‑Unis, VSP propose plusieurs formules d’assurance vision destinées aux adultes de 65 ans et plus. Ces forfaits complètent la couverture de Medicare, qui ne rembourse pas les examens de routine ni la plupart des lunettes.",
+  "corps": "## Couverture des examens de vue et des lunettes\nVSP commercialise des plans individuels, pour deux personnes ou familiaux qui permettent aux assurés de choisir un ophtalmologiste ou un opticien parmi les praticiens participants. Les forfaits couvrent les examens de vue de routine, les montures, les verres correcteurs et certains traitements de lentilles, selon le niveau choisi. Les prestations sont définies par chaque police : elles précisent les franchises, les montants alloués et les intervalles de prise en charge.\n\n## Distinction avec Medicare\nMedicare, le régime public d’assurance santé, ne prend pas en charge les examens de vue destinés à la correction optique ni la majorité des achats de lunettes ou de lentilles. Il ne prévoit d’exception que pour des verres correctifs après une chirurgie de la cataracte. Certains contrats Medicare Advantage intègrent des avantages en vision, mais les détails varient selon le plan choisi. Les assurances VSP sont donc des produits distincts : elles ne sont ni des assurances complémentaires Medicare, ni des assurances Medicare Supplement, et elles ne se coordonnent pas avec d’autres couvertures.\n\n## Les formules VSP disponibles\nLes offres VSP comprennent les niveaux « Standard », « EasyOptions », « Enhanced » et « EyewearOnly ». La disponibilité et le contenu des prestations diffèrent d’un État à l’autre. Les assurés peuvent, après discussion avec leur professionnel de la vue, ajouter des options EasyOptions pour adapter la prise en charge à leurs besoins spécifiques, comme le choix de verres progressifs pour l’un des conjoints et de verres unifocaux pour l’autre. Le coût total à prévoir inclut la prime, les éventuels tickets modérateurs et le devis complet des lunettes (monture, verres et traitements).\n\n## Gestion et accès aux prestataires\nChaque adhérent dispose d’un compte VSP permettant de consulter le répertoire des praticiens participants via une recherche par code postal. Cette plateforme facilite la prise de rendez‑vous et le suivi des dépenses engagées. Les couples ou les familles peuvent ainsi mutualiser un même compte tout en conservant des prescriptions distinctes.\n\nLes assurances VSP offrent donc une solution dédiée aux besoins visuels des seniors, en complément de la protection médicale de base, avec une variété de forfaits adaptés aux différents usages (lecture, écrans, activités sportives).",
+  "mots_cles": [
+    "VSP",
+    "assurance vision",
+    "retraités",
+    "États‑Unis",
+    "Medicare"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-29T11:38:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/M%C3%BCnster%2C_Augenoptikergesch%C3%A4ft%2C_Schaufenster_--_2023_--_9186-8.jpg/1280px-M%C3%BCnster%2C_Augenoptikergesch%C3%A4ft%2C_Schaufenster_--_2023_--_9186-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dietmar Rabich",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Augenoptikergesch%C3%A4ft,_Schaufenster_--_2023_--_9186-8.jpg",
+    "legende": "Decorated shop window of optician shop in Ringoldsgasse, Münster , North Rhine-Westphalia , Germany",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Münster, Augenoptikergeschäft, Schaufenster -- 2023 -- 9186-8.jpg"
+  },
+  "sources": [
+    {
+      "media": "Markets Insider",
+      "titre": "Vision Insurance for Retirees (2027): A Look at VSP's Eye Care and Eyewear Benefits by Consumer365",
+      "url": "https://markets.businessinsider.com/release/330474/vision-insurance-for-retirees-2027-a-look-at-vsps-eye-care-and-eyewear-benefits-by-consumer365-54lq0i"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
