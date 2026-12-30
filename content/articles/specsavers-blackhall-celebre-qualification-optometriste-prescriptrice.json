@@ -1,0 +1,33 @@
+{
+  "slug": "specsavers-blackhall-celebre-qualification-optometriste-prescriptrice",
+  "titre": "Specsavers Blackhall célèbre la qualification d’une optométriste et d’une prescriptrice indépendante",
+  "chapeau": "À Édimbourg, le magasin Specsavers Blackhall a annoncé que Wendy Tunnah devient optométriste diplômée et que Laura Stainton obtient la qualification d’independent prescriber. Ces deux avancements renforcent la capacité du point de vente à gérer l’ensemble du parcours de soin oculaire.",
+  "corps": "## Wendy Tunnah, 27 ans, passe du temps partiel aux examens complets\r\nAprès cinq années d’alternance entre études et travail à temps partiel, Wendy Tunnah, originaire de Corstorphine, a reçu son diplôme d’optométriste et travaille désormais à plein temps dans le magasin Specsavers Blackhall. Elle réalise des examens de vue de routine et des bilans approfondis, prescrit des lunettes et des lentilles de contact, et utilise son expertise pour détecter d’éventuels problèmes de santé oculaire, orientant les patients vers des spécialistes quand cela est nécessaire. \n\r\n## Laura Stainton, 26 ans, obtient le statut d’independent prescriber\r\nLaura Stainton, résidente de longue date à Édimbourg et employée du magasin depuis trois ans, a validé la qualification d’independent prescriber (IP). Cette formation lui permet d’évaluer cliniquement les patients, d’établir un diagnostic, de définir la prise en charge appropriée et de prescrire directement les traitements requis, sans renvoi systématique à un autre professionnel. Cette compétence élargit la prise en charge au sein du même magasin, du dépistage à la prescription. \n\r\n## Réactions de la direction\r\nAdam Gordon, directeur ophtalmique de Specsavers Blackhall, a souligné que ces deux promotions illustrent le travail acharné et la volonté de progression des collaborateurs. Il a précisé que la qualification d’independent prescriber de Laura représente un atout majeur pour les patients du quartier et pour la communauté locale. \n\r\nCes évolutions de compétences au sein d’un même point de vente permettent aux porteurs de lunettes et de lentilles d’Edimbourg d’accéder à un suivi complet, de la mesure de la réfraction à la prescription de traitements, tout en restant dans le même cadre de confiance.",
+  "mots_cles": [
+    "optométrie",
+    "prescription indépendante",
+    "Edimbourg",
+    "Specsavers",
+    "soin oculaire"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T17:38:37+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Optometry_Testing.jpg/1280px-Optometry_Testing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dresden Vision",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optometry_Testing.jpg",
+    "legende": "Optometry Testing",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optometry Testing.jpg"
+  },
+  "sources": [
+    {
+      "media": "Edinburgh News",
+      "titre": "Edinburgh opticians store celebrates duo of staff qualifications",
+      "url": "https://www.edinburghnews.scotsman.com/your-world/edinburgh-opticians-store-celebrates-duo-of-staff-qualifications-9532964"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
