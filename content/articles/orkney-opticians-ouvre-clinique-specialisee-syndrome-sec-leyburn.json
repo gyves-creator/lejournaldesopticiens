@@ -1,0 +1,33 @@
+{
+  "slug": "orkney-opticians-ouvre-clinique-specialisee-syndrome-sec-leyburn",
+  "titre": "Orkney Opticians ouvre une clinique spécialisée dans le syndrome de l’œil sec à Leyburn",
+  "chapeau": "Une nouvelle consultation dédiée aux yeux secs a été inaugurée par Orkney Opticians à Leyburn, dans le North Yorkshire. Le dispositif propose des bilans détaillés, le test InflammaDry et plusieurs traitements adaptés aux patients locaux.",
+  "corps": "## Un espace dédié au diagnostic du syndrome de l’œil sec\nOrkney Opticians, opticien indépendant de Leyburn, a aménagé une salle de consultation spécialement conçue pour les personnes souffrant de sécheresse oculaire. Chaque visite débute par un questionnaire complet portant sur les symptômes et leur impact quotidien, afin de cerner les causes sous‑jacentes. Le praticien utilise ensuite des colorants spécifiques, des mesures du volume lacrymal et une imagerie du segment antérieur de l’œil.\n\n## InflammaDry, un test de l’inflammation de la surface oculaire\nLe dispositif le plus récent installé dans la clinique est le test InflammaDry. Il détecte la présence d’un marqueur inflammatoire à la surface de l’œil, souvent élevé chez les patients atteints de sécheresse oculaire. Le résultat, positif ou négatif, aide l’optométriste à orienter le choix du traitement.\n\n## Des traitements ciblés, de la chaleur aux bouchons lacrymaux\nParmi les options proposées, on trouve l’expression des glandes de Meibomian et le débridement des paupières, visant à dégager les voies de sécrétion. La thérapie par masque chauffant Activa réchauffe les glandes lacrymales pour débloquer les obstructions. Un dispositif appelé Nu‑lids exfolie les paupières et les cils, éliminant les débris liés à la blépharite antérieure. Le produit ZEST, solution antibactérienne à base de gombo, nettoie les paupières et limite l’accumulation inflammatoire. Enfin, pour les cas où la rétention du film lacrymal est insuffisante, la clinique propose des bouchons lacrymaux (punctal plugs) insérés dans les conduits lacrymaux afin de retenir l’humidité.\n\n## Accès à la prise de rendez‑vous\nLes patients du North Yorkshire peuvent réserver une consultation via le site internet d’Orkney Opticians. Le directeur et optométriste Lewis Chatwin‑Jones a déclaré : \"We wanted to create a dedicated space where patients could receive a thorough assessment\". Cette initiative vise à offrir un suivi plus complet aux porteurs de troubles oculaires liés à la sécheresse, en combinant diagnostic précis et traitements personnalisés.",
+  "mots_cles": [
+    "sécheresse oculaire",
+    "clinique spécialisée",
+    "InflammaDry",
+    "traitements optiques",
+    "Orkney Opticians"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-30T08:38:50+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hou_Yifan_%2829762728494%29_%28cropped%29.jpg/1280px-Hou_Yifan_%2829762728494%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Andreas Kontokanis from Piraeus, Greece",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hou_Yifan_(29762728494)_(cropped).jpg",
+    "legende": "Hou Yifan at the 2016 Chess Olympiad",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Hou Yifan (29762728494) (cropped).jpg"
+  },
+  "sources": [
+    {
+      "media": "The Northern Echo",
+      "titre": "Leyburn opticians opens specialist dry eye clinic",
+      "url": "https://www.thenorthernecho.co.uk/news/26842848.leyburn-opticians-opens-specialist-dry-eye-clinic/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
