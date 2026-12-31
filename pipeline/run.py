@@ -114,6 +114,8 @@ def main(journal=print):
     reguliers = [r for r in cfg["rubriques"] if not r.get("declenchement") and not r.get("secours")]
     evenementiels = [r for r in cfg["rubriques"] if r.get("declenchement")]
     slugs_reg = {r["slug"] for r in reguliers}
+    if cfg["publication"].get("international_compte", False):
+        slugs_reg |= {r["slug"] for r in secours}  # les articles de l'étranger comptent dans l'objectif du jour
     du_jour = lambda slug: sum(1 for a in aujourdhui if a["rubrique"] == slug)  # noqa: E731
     publies_total = 0
 
@@ -249,6 +251,26 @@ def main(journal=print):
             inter.sort(key=lambda c: c[0]["score"], reverse=True)
             for ev, rub in inter:
                 if publies >= a_publier or du_jour(rub["slug"]) >= rub["quota"]:
+                    break
+                if deja_traite(ev, recents, liens_utilises | liens_rates) or meme_noms_propres(ev, recents):
+                    continue
+                if publier(ev, rub):
+                    publies += 1
+        # ── A ter. Objectif quotidien obligatoire : en fin de journée, s'il manque encore des articles,
+        #    on élargit la recherche aux sujets des dernières semaines (France puis étranger), toujours sourcés.
+        P = cfg["publication"]
+        if publies < a_publier and heure >= P.get("objectif_heure", 15):
+            fen = P.get("fenetre_objectif_heures", 720)
+            journal(f"Objectif du jour non atteint ({publies}/{a_publier}) : recherche élargie aux {fen // 24} derniers jours")
+            larges = []
+            for rub in reguliers + secours:
+                for ev in sources.regrouper(sources.collecter(rub, fen, journal)):
+                    if not deja_traite(ev, recents, liens_utilises | liens_rates) and not meme_noms_propres(ev, recents):
+                        larges.append((ev, rub))
+            # France d'abord, puis les sujets les plus repris et les plus récents
+            larges.sort(key=lambda c: (not c[1].get("secours"), c[0]["score"]), reverse=True)
+            for ev, rub in larges:
+                if publies >= a_publier:
                     break
                 if deja_traite(ev, recents, liens_utilises | liens_rates) or meme_noms_propres(ev, recents):
                     continue

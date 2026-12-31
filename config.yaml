@@ -38,7 +38,10 @@ publication:
     14: 1
     18: 1
   fenetre_heures: 120   # 5 jours : sujets de consommation moins fréquents que l'actualité générale
-  mots_min: 250
+  mots_min: 220
+  objectif_heure: 15            # à partir de 15 h, si l'objectif du jour n'est pas atteint…
+  international_compte: true     # les articles « Ailleurs » comptent dans les 4 articles du jour
+  fenetre_objectif_heures: 720  # …on élargit la recherche aux 30 derniers jours (sujets toujours sourcés)
   matiere_min: 400
   medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo", "macrumors forums", "forum", "forums", "xda-developers.com", "commentcamarche.net", "lesbonsplans", "bons-plans", "bonplan", "radins.com", "promo", "cdiscount.com", "amazon.fr", "amazon.com", "doctissimo", "doctissimo.fr", "santemagazine forum", "aufeminin", "journaldesfemmes forum", "passeportsante forum", "topsante forum", "naturopathe", "alternativesante", "nexus", "lelibrepenseur", "francesoir", "msn.com", "zonebourse.com"]
   # Exclus de toutes les rubriques : promos et bons plans, bourse, sport, people et vie privée, faits divers sans lien,
