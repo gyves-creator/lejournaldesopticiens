@@ -1,0 +1,33 @@
+{
+  "slug": "assurance-vision-vsp-travailleurs-independants-usa",
+  "titre": "Assurance vision VSP pour travailleurs indépendants aux USA",
+  "chapeau": "New York, le groupe VSP propose des assurances vision autonomes destinées aux freelances, consultants et chefs d’entreprise. Quatre formules – Standard, EasyOptions, Enhanced et EyewearOnly – sont présentées pour couvrir les examens, les lunettes et les lentilles.",
+  "corps": "## Quatre formules proposées\nVSP commercialise des **VSP Individual Vision Plans** qui se déclinent en quatre niveaux. Le plan **Standard** offre une couverture de base incluant les examens de vue et une aide financière pour les verres ou les montures. **EasyOptions** ajoute des options de remboursement plus souples, tandis que **Enhanced** propose des montants de prise en charge plus élevés et la possibilité de choisir parmi un réseau élargi de prestataires. Le **EyewearOnly** se concentre exclusivement sur les aides liées aux lunettes et aux lentilles, sans inclure les examens de routine.\n\n## Contenu des garanties\nSelon les documents de VSP, les prestations peuvent couvrir :\n- **Examen de la vue complet** : contrôle de la santé oculaire et mise à jour de l’ordonnance.\n- **Lunettes de prescription** : prise en charge partielle du prix des montures et des verres, y compris les traitements anti-reflet.\n- **Lentilles de contact** : allocation pour les lentilles souples et les frais de mise en forme.\n- **Améliorations de verres** : options pour les verres progressifs ou à indice élevé.\nLes plans varient quant aux montants remboursés, aux franchises éventuelles et aux exigences de réseau de prestataires. Les assurés doivent choisir un professionnel inscrit dans le **réseau VSP** pour bénéficier du plein montant de la prise en charge.\n\n## Gestion autonome des dépenses de santé visuelle\nPour les travailleurs indépendants, ces assurances constituent une solution distincte des assurances maladie classiques. Chaque plan possède son propre **prime** (cotisation annuelle) et son **structure de bénéfices**, ce qui implique que les frais restent à la charge de l’assuré en dehors des plafonds prévus. Les personnes de plus de 65 ans qui continuent une activité indépendante peuvent également souscrire ces formules, selon les mêmes critères que les plus jeunes.\n\n## Points d’attention pour l’inscription\nAvant de s’engager, il est recommandé de consulter les conditions détaillées de chaque plan afin de vérifier :\n- Le niveau de remboursement correspondant aux besoins (examen, lunettes, lentilles).\n- L’obligation de recourir à un prestataire du réseau VSP.\n- Les éventuelles limites annuelles de prise en charge.\nCette démarche permet aux travailleurs autonomes de planifier leurs dépenses de santé visuelle en fonction de leur budget et de la fréquence de renouvellement de leurs équipements optiques.",
+  "mots_cles": [
+    "assurance vision",
+    "travailleurs indépendants",
+    "VSP",
+    "États‑Unis",
+    "plans individuels"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-31T12:38:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_1.jpg/1280px-Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_eyeglasses_framed_on_wall_of_optiician_office,_Uptown_New_Orleans_-_1.jpg",
+    "legende": "Old eyeglasses framed on wall of optiician office, Uptown New Orleans. Pince-nez &amp;c. Rather hard to photograph as under reflective glass.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Old eyeglasses framed on wall of optiician office, Uptown New Orleans - 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Markets Insider",
+      "titre": "Vision Insurance for Self-Employed Individuals (2027): Understanding VSP's Individual Coverage Options by Better Business Advice",
+      "url": "https://markets.businessinsider.com/release/330584/vision-insurance-for-selfemployed-individuals-2027-understanding-vsps-individual-coverage-options-by-better-business-advice-enb7un"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
