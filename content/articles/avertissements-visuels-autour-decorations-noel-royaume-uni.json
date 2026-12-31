@@ -1,0 +1,33 @@
+{
+  "slug": "avertissements-visuels-autour-decorations-noel-royaume-uni",
+  "titre": "Avertissements visuels autour des décorations de Noël au Royaume-Uni",
+  "chapeau": "À l'approche des fêtes, des opticiens britanniques incitent les usagers à surveiller leurs yeux face aux lumières de Noël. Des halos, traînées ou halos arc-en-ciel peuvent révéler des problèmes de vision nécessitant une consultation.",
+  "corps": "## Halos, traînées et formes étoilées autour des ampoules\nLe contact‑lens optician Tina Patel, de la chaîne Feel Good Contacts, rappelle que les décorations lumineuses peuvent mettre en évidence des troubles visuels. Si les ampoules apparaissent entourées d’anneaux lumineux, de rayons allongés ou d’étoiles, cela peut indiquer que la lumière se disperse ou que la mise au point est altérée. L’astigmatisme produit souvent des points de lumière étirés ou en forme d’étoile, tandis que la cataracte crée un halo flou autour des sources brillantes. Des lunettes sales ou une sécheresse oculaire peuvent également accentuer ces effets.\n\n## Signes d’alerte nécessitant une visite médicale\nUn halo multicolore soudain, accompagné de douleur oculaire intense, d’œil rouge, de céphalées, de vision floue ou de nausées, doit être considéré comme un symptôme d’hypertonie aiguë du nerf optique (glaucome aigu). Dans ce cas, il est recommandé de consulter d’urgence un médecin plutôt que d’attendre un examen de routine. De même, une vision double ou une détérioration rapide de la clarté visuelle doit entraîner une prise de rendez‑vous immédiate avec un optométriste.\n\n## Conduite et sécurité routière pendant les fêtes\nL’AA (Automobile Association) estime que plus de 21 millions de véhicules circuleront chaque jour sur les routes britanniques avant le réveillon. Une vision altérée augmente le risque d’accident. Si les symptômes décrits affectent la conduite, il faut s’arrêter en lieu sûr et éviter de reprendre le volant tant que la vision n’est pas rétablie. L’opticien conseille de planifier un contrôle visuel avant les déplacements festifs afin de garantir une conduite sécurisée.",
+  "mots_cles": [
+    "halos",
+    "cataracte",
+    "astigmatisme",
+    "glaucome",
+    "sécurité routière"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-31T20:02:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/One_of_the_oldest_ophthalmic_optician_in_Rome.jpg/1280px-One_of_the_oldest_ophthalmic_optician_in_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Albarubescens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:One_of_the_oldest_ophthalmic_optician_in_Rome.jpg",
+    "legende": "Uno dei più antichi ottici oftalmici (1886) a Roma",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:One of the oldest ophthalmic optician in Rome.jpg"
+  },
+  "sources": [
+    {
+      "media": "Daily Record",
+      "titre": "Optician names two warning signs of eye damage that are more obvious this week",
+      "url": "https://www.dailyrecord.co.uk/news/health/christmas-light-eye-health-warning-38006957"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

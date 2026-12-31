@@ -1,0 +1,32 @@
+{
+  "slug": "secheresse-oculaire-lentilles-inconfortables-pendant-grossesse",
+  "titre": "Sécheresse oculaire : lentilles inconfortables pendant la grossesse",
+  "chapeau": "Les changements hormonaux de la grossesse peuvent altérer le film lacrymal et rendre le port de lentilles de contact difficile. Les spécialistes conseillent de réduire le temps de port et de privilégier les lunettes, notamment lors de l'accouchement.",
+  "corps": "## Sécheresse oculaire et lentilles pendant la grossesse\nChez la femme enceinte, les fluctuations hormonales peuvent perturber le fonctionnement des glandes de Meibomius, situées au niveau des paupières. Ces glandes sécrètent une substance lipidique qui limite l'évaporation du film lacrymal, la fine pellicule de larmes qui protège la surface de l’œil. Lorsque leur activité est réduite, le film devient moins stable, entraînant une sécheresse oculaire transitoire. Cette sécheresse se traduit souvent par une sensation de grain de sable et par le phénomène où « la lentille colle sur l'œil », selon le Dr Romain Nicolau, chirurgien ophtalmologiste.\n\n## Recommandations pratiques pour les futures mamans\nLe port de lentilles reste possible, mais le confort diminue. Les professionnels recommandent de limiter la durée quotidienne de port et d’alterner avec des lunettes afin d’éviter l’irritation. En cas de gêne persistante, il est conseillé de consulter un ophtalmologiste pour adapter le traitement ou le type de lentilles.\n\n## Précautions le jour de l’accouchement\nLe Dr Nicolau précise que dormir avec des lentilles augmente le risque d’infection oculaire, risque qui peut se multiplier lors du travail, qui peut durer longtemps. Il préconise donc de placer une paire de lunettes dans la valise de maternité et de les porter pendant le travail et après la naissance. Cette précaution permet d’éviter le port prolongé de lentilles pendant les phases de sommeil ou de repos imprévues.\n\n## Vision de près après la naissance\nLes femmes myopes voient généralement mieux de près que de loin. Ainsi, même sans lunettes, elles peuvent distinguer les traits du nouveau‑né à courte distance, mais garder leurs lunettes à portée de main reste recommandé pour une vision optimale.",
+  "mots_cles": [
+    "grossesse",
+    "lentilles",
+    "sécheresse oculaire",
+    "lunettes",
+    "ophtalmologiste"
+  ],
+  "rubrique": "bien-acheter",
+  "publie_le": "2026-12-31T20:01:00+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Eye_exam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Auteur inconnu",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Eye_exam.jpg",
+    "legende": "Examen ophtalmologique Source: http://www.nei.nih.gov/photo/eye_exam/index.asp",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Magicmaman",
+      "titre": "D'où vient cette sensation de grain de sable dans les yeux pendant la grossesse ?",
+      "url": "https://www.magicmaman.com/d-ou-vient-cette-sensation-de-grain-de-sable-dans-les-yeux-pendant-la-grossesse,3788757.asp"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "allongement-trois-ans-prise-charge-lunettes-apres-vote-senatorial",
+  "titre": "Allongement à trois ans de la prise en charge des lunettes après le vote sénatorial",
+  "chapeau": "Le Sénat a adopté un amendement visant à passer la périodicité de remboursement des lunettes de deux à trois ans pour les assurés de 16 ans et plus. Un dispositif de renouvellement anticipé pour raisons médicales reste inchangé, mais l'amendement doit encore être intégré au texte définitif du PLFSS 2027.",
+  "corps": "## Périodicité de droit commun portée à trois ans\nDans le cadre du projet de loi de finances de la Sécurité sociale (PLFSS) pour 2027, le Sénat a voté un amendement qui propose d’allonger la période entre deux prises en charge d’équipements optiques. Actuellement, un nouvel équipement (lunettes ou verres) peut être remboursé tous les deux ans. L’amendement, porté par les sénatrices Marie‑Claude Lermytte et Maryse Carrère, souhaite que cette «périodicité de droit commun» passe à trois ans pour les personnes âgées de seize ans et plus. Cette mesure vise à espacer les remboursements tout en conservant la possibilité de les obtenir lorsqu’elles sont réellement nécessaires.\n\n## Renouvellement anticipé maintenu pour raisons médicales\nL’amendement précise que les dérogations déjà prévues pour des évolutions rapides de la vue ou pour des pathologies restent en vigueur. Ainsi, si l’état de santé visuel d’un assuré justifie un changement d’équipement avant l’échéance du délai de trois ans, le «renouvellement anticipé pour raisons médicales» demeure possible. Les auteurs insistent sur le fait que chaque assuré doit pouvoir disposer d’un équipement adapté à ses besoins visuels, même en cas de progression rapide de la déficience.\n\n## Situation législative\nBien que l’amendement ait été adopté par le Sénat, il doit encore être intégré dans le texte définitif du PLFSS 2027 pour entrer en vigueur. Jusqu’à ce que le texte final soit publié, la règle actuelle de prise en charge tous les deux ans reste applicable.",
+  "mots_cles": [
+    "remboursement lunettes",
+    "périodicité trois ans",
+    "amendement sénat",
+    "renouvellement anticipé"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2026-12-31T20:02:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_4.jpg/1280px-Old_eyeglasses_framed_on_wall_of_optiician_office%2C_Uptown_New_Orleans_-_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_eyeglasses_framed_on_wall_of_optiician_office,_Uptown_New_Orleans_-_4.jpg",
+    "legende": "Old eyeglasses framed on wall of optiician office, Uptown New Orleans. Pince-nez &amp;c. Rather hard to photograph as under reflective glass.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Old eyeglasses framed on wall of optiician office, Uptown New Orleans - 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Remboursement des lunettes : ce qui pourrait changer après ce vote au Sénat",
+      "url": "https://www.cnews.fr/france/2026-12-04/remboursement-des-lunettes-ce-qui-pourrait-changer-apres-ce-vote-au-senat-1966499"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
