@@ -1,0 +1,33 @@
+{
+  "slug": "84-futurs-opticiens-privilegient-sites-specialises-premier-emploi",
+  "titre": "84 % des futurs opticiens privilégient les sites spécialisés pour leur premier emploi",
+  "chapeau": "Le baromètre 2026 de Gallileo Business Consulting révèle que les sites dédiés à l’optique sont le canal le plus utilisé par les étudiants en optique. D’autres canaux, comme la rencontre directe en magasin ou les réseaux sociaux, complètent leurs recherches.",
+  "corps": "## Les sites spécialisés en tête de la recherche\nSelon le baromètre « Marque employeur – Futurs diplômés en optique 2026 » réalisé en novembre 2026 auprès de 273 étudiants, 84 % déclarent recourir aux sites spécialisés en optique, parmi lesquels Acuité.fr, pour dénicher leur premier poste. Les sites internet des enseignes arrivent en quatrième position avec 38 % des réponses, tandis que les plateformes d’emploi généralistes sont citées par 29 % des étudiants.\n\n## Rencontres directes et réseaux sociaux\nLa deuxième voie privilégiée est la rencontre directe avec des opticiens en magasin, choisie par 68 % des répondants. Les réseaux sociaux sont mobilisés par 48 % des étudiants, légèrement devant le réseau personnel et professionnel (45 %) et le réseau de l’école ou des anciens (44 %). La presse générale et les outils d’intelligence artificielle ne sont mentionnés que par 6 % des participants.\n\nDéjà à la sortie de leurs études, 31 % des futurs diplômés ont reçu une offre de CDI (contrat à durée indéterminée). Cette proportion varie selon le niveau de formation : 46 % des étudiants en Licence ou Bachelor, contre 23 % des titulaires d’un BTS (Brevet de Technicien Supérieur). Parmi les alternants, 70 % envisagent de rester chez leur employeur actuel après la fin du contrat d’alternance.\n\nLes critères d’attractivité sont clairement identifiés. La transparence sur le poste – salaire, avantages, missions et horaires – est jugée essentielle par 90 % des étudiants. La qualité humaine des échanges compte pour 87 % d’entre eux, et 98 % considèrent que l’engagement d’une enseigne en matière de qualité de vie au travail et d’équilibre entre vie professionnelle et vie personnelle constitue un facteur décisif.\n\nCes résultats soulignent l’importance pour les enseignes d’optique d’être visibles sur les plateformes spécialisées et de proposer des conditions de travail transparentes et équilibrées. La visibilité en magasin et sur les réseaux sociaux reste également un levier majeur pour attirer les jeunes diplômés.",
+  "mots_cles": [
+    "emploi optique",
+    "sites spécialisés",
+    "CDI",
+    "alternance",
+    "Gallileo"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2027-01-01T18:38:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg/1280px-Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Андрей Романенко",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optician_shop_and_hobby_shop_in_T%C3%A1pi%C3%B3szele.jpg",
+    "legende": "Optician shop and hobby shop in Tápiószele",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optician shop and hobby shop in Tápiószele.jpg"
+  },
+  "sources": [
+    {
+      "media": "Acuité",
+      "titre": "Comment les futurs opticiens cherchent-ils leur premier emploi ? Le classement des canaux les plus utilisés",
+      "url": "https://www.acuite.fr/actualites/profession/comment-les-futurs-opticiens-cherchent-ils-leur-a339436"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
