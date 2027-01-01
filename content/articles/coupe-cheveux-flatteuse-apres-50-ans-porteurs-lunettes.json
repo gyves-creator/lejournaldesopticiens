@@ -1,0 +1,33 @@
+{
+  "slug": "coupe-cheveux-flatteuse-apres-50-ans-porteurs-lunettes",
+  "titre": "Coupe de cheveux flatteuse après 50 ans pour les porteurs de lunettes",
+  "chapeau": "Les coiffeurs consultés par le magazine Grazia recommandent plusieurs coupes qui harmonisent monture et visage après 50 ans. Le carré légèrement dégradé apparaît comme la solution la plus polyvalente.",
+  "corps": "## Le carré légèrement dégradé, coupe de référence\nSelon les coiffeurs cités par *Grazia*, le carré légèrement dégradé constitue la valeur sûre pour les personnes de plus de 50 ans qui portent des lunettes. La longueur s’arrête au niveau du menton ou juste en dessous, ce qui encadre le visage sans masquer les montures. Des mèches subtilement effilées autour du visage apportent légèreté et évitent l’effet « casque ». Le style s’adapte à différents types de cheveux : il peut être porté lisse, légèrement ondulé ou avec un mouvement naturel. En fonction de la densité de la monture, les coiffeurs suggèrent un dégradé doux pour les montures imposantes et plus de mouvement pour les montures discrètes.\n\n## Franges et longueurs mi‑longues, alternatives populaires\nParmi les options qui ne nécessitent pas d’abandonner la frange, les experts mentionnent la frange rideau, séparée au milieu et légèrement ouverte sur les côtés, qui encadre le regard sans alourdir la monture. La frange latérale constitue également une alternative élégante, permettant de dégager le front et d’adoucir les traits. Pour celles et ceux qui préfèrent garder leurs longueurs, les cheveux mi‑longs dégradés, portés avec de légères ondulations, offrent du mouvement autour du visage et évitent que la chevelure ne paraisse trop lourde à côté des lunettes. Ces coupes sont présentées comme faciles à personnaliser selon la forme du visage et le style de la monture.\n\n## L’équilibre entre cheveux et lunettes\nLes coiffeurs soulignent que les lunettes ne sont pas de simples accessoires pratiques ; elles participent au style global du visage. Une coiffure trop compacte peut accentuer la lourdeur d’une monture épaisse, tandis qu’une coupe souple, légèrement dégradée et aérienne apporte du mouvement et adoucit les traits. L’objectif, selon les spécialistes, est de trouver un équilibre qui met en valeur le regard sans transformer le visage. Le choix final doit avant tout correspondre à ce dans quoi la personne se sent belle et à l’aise.",
+  "mots_cles": [
+    "coiffure",
+    "lunettes",
+    "carré dégradé",
+    "frange",
+    "plus de 50 ans"
+  ],
+  "rubrique": "bien-acheter",
+  "publie_le": "2027-01-01T14:38:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg/1280px-Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Shixart1985",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Selection_of_stylish_eyeglasses_displayed_in_organized_trays_for_customers_in_an_optical_store_during_daylight_hours.jpg",
+    "legende": "Various pairs of eyeglasses are neatly arranged in trays, showcasing different styles and colors. Customers browse through the collection for their preferred choice in an optical store.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Selection of stylish eyeglasses displayed in organized trays for customers in an optical store during daylight hours.jpg"
+  },
+  "sources": [
+    {
+      "media": "Grazia",
+      "titre": "\"C'est l'une des plus jolies à porter avec des lunettes\" : les coiffeurs sont formels, voici la coupe la plus flatteuse à associer à votre monture après 50 ans",
+      "url": "https://www.grazia.fr/beaute/coiffure/cest-lune-des-plus-jolies-a-porter-avec-des-lunettes-les-coiffeurs-sont-formels-voici-la-coupe-la-plus-flatteuse-a-associer-a-votre-monture-apres-50-ans-1307337.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
