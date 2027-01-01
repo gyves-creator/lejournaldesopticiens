@@ -1,0 +1,33 @@
+{
+  "slug": "baisse-remboursement-lunettes-50-nouvelles-contraintes-opticiens",
+  "titre": "Baisse du remboursement des lunettes à 50 % : nouvelles contraintes pour les opticiens",
+  "chapeau": "Depuis le 1er janvier 2027, la Sécurité sociale ne rembourse plus que 50 % du tarif de base des lunettes, contre 60 % auparavant. Cette réduction entraîne une charge administrative supplémentaire pour les opticiens, illustrée par le cas de Cédric Morazzani à Miramont‑de‑Guyenne.",
+  "corps": "## Le taux de remboursement passe à 50 %\nÀ compter du 1er janvier 2027, l’Assurance maladie obligatoire (AMO) applique un taux de 50 % sur la base de remboursement des lunettes, contre 60 % jusqu’à fin 2026. L’arrêté publié au Journal officiel le 19 décembre précise que la base de remboursement d’une paire complète (monture et deux verres) hors dispositif « 100 % Santé » est de 0,15 €, soit 7,5 centime d’euro versés par la Sécurité sociale, contre 9 centimes précédemment. Le demi‑centime étant inexistant, l’arrondi est prévu pour chaque paire.\n\nL’opticien Cédric Morazzani, installé à Miramont‑de‑Guyenne, signale que les devis établis en 2026 pour une livraison en janvier 2027 devront être refaits. Un second devis doit être édité, conservé dans le dossier client, et les logiciels de facturation reparamétrés. Il ajoute que la nouvelle obligation implique également la mise en place d’un affichage légal et d’une notice d’information à destination de la clientèle. Selon ses propos, le temps consacré à expliquer la procédure dépasse désormais celui dédié à la fabrication des lunettes.\n\n## Impact limité pour les porteurs de lunettes\nPour les assurés, la baisse du taux se traduit par quelques centimes d’euro de moins par paire, le dispositif « 100 % Santé » restant intégralement pris en charge, sans reste à charge. Les complémentaires santé sont attendues à compenser la différence, ce qui, d’après l’Union nationale des organismes complémentaires d’assurance maladie (Unocam), entraînera une hausse de leur contribution.\n\n## Cadre législatif et perspectives\nLe gouvernement a retiré du budget de la Sécurité sociale 2027 le délai de trois ans, initialement voté par le Sénat, concernant le renouvellement obligatoire des lunettes. Ce volet reste toutefois modifiable par décret. L’Unocam, dans un avis du 9 décembre, s’est opposé au projet d’arrêté fixant les taux de participation des assurés sociaux dans le cadre des transferts de dépenses.\n\nEn cas de litige lié à la facturation ou à la conformité du devis, les patients peuvent adresser une réclamation écrite à l’opticien, saisir le médiateur de la consommation ou signaler le problème sur la plateforme SignalConso de la DGCCRF.",
+  "mots_cles": [
+    "remboursement lunettes",
+    "taux AMO",
+    "opticien",
+    "paperasse",
+    "100 % Santé"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2027-01-01T07:38:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Eyeglasses_%28AM_71518-6%29.jpg/1280px-Eyeglasses_%28AM_71518-6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Auteur inconnu",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyeglasses_(AM_71518-6).jpg",
+    "legende": "Eyeglasses gold rimmed gentleman's spectacles, gold arms covered in tortoiseshell; light blue-green tinted lenses, round; one nose pad missing.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Eyeglasses (AM 71518-6).jpg"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Miramont-de-Guyenne : un opticien dénonce la « paperasse en plus » liée à la baisse des remboursements de la Sécurité sociale",
+      "url": "https://www.sudouest.fr/lot-et-garonne/miramont-de-guyenne/miramont-de-guyenne-un-opticien-denonce-la-paperasse-en-plus-liee-a-la-baisse-des-remboursements-de-la-securite-sociale-32010182.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
