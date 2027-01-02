@@ -1,0 +1,33 @@
+{
+  "slug": "reduction-taux-remboursement-lunettes-50-2027",
+  "titre": "Réduction du taux de remboursement des lunettes à 50 % dès 2027",
+  "chapeau": "Depuis le 1er janvier 2027, l’Assurance maladie ne rembourse plus que 50 % du tarif de base des lunettes et lentilles, contre 60 % auparavant. La différence est désormais à la charge des complémentaires santé, ce qui modifie le reste à charge des assurés.",
+  "corps": "## Le nouveau taux de remboursement\nLe 1er janvier 2027 marque le passage du taux de prise en charge des équipements optiques de 60 % à 50 % de la base de remboursement, selon l’arrêté du 18 décembre 2026. Ce dispositif s’applique aux montures comme aux verres, quel que soit le type d’appareil (lunettes ou lentilles) inscrit sur la liste des produits remboursables du régime général.\n\nLe recul de dix points du ticket modérateur implique que la part supplémentaire, soit 10 % du coût, doit être couverte par l’assuré ou sa complémentaire santé. Les contrats d’entrée de gamme, qui se sont calés sur les anciens plafonds, risquent d’engendrer un reste à charge plus élevé. Les porteurs de lunettes sont ainsi incités à vérifier les garanties optiques de leur mutuelle, voire à envisager un changement de contrat pour éviter une hausse de leurs dépenses.\n\n## Cadre réglementaire et contexte sectoriel\nLe décret publié à l’été 2026 avait d’abord relevé les bornes du ticket modérateur applicable aux équipements d’optique, ouvrant la voie à l’arrêté du 18 décembre 2026. Cette mesure s’inscrit dans la volonté affichée des pouvoirs publics de transférer une partie du coût de l’optique vers les organismes complémentaires, afin de contenir les dépenses de l’Assurance maladie. Elle intervient alors que la fréquence de renouvellement remboursé reste fixée à une paire tous les trois ans pour les adultes dont la vue n’a pas évolué. Le secteur de l’optique fait également face à d’autres difficultés, dont une fuite de données ayant touché près de 1,9 million de porteurs de lunettes l’an dernier, renforçant la sensibilité des clients aux questions de coût et de confiance.",
+  "mots_cles": [
+    "remboursement lunettes",
+    "mutuelle santé",
+    "ticket modérateur",
+    "Assurance maladie",
+    "optique"
+  ],
+  "rubrique": "prix-remboursements",
+  "publie_le": "2027-01-02T13:38:33+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Assurance_Maladie_%C3%A0_Rochefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marion1000",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assurance_Maladie_%C3%A0_Rochefort.jpg",
+    "legende": "Caisse d'assurance maladie de Rochefort",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Assurance Maladie à Rochefort.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lesnewsdunet",
+      "titre": "Remboursement des lunettes : la part de la Sécurité sociale recule au profit des mutuelles",
+      "url": "https://www.lesnewsdunet.com/lesactus/remboursement-lunettes-secu-recule-mutuelles.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
