@@ -1,0 +1,33 @@
+{
+  "slug": "royaume-uni-controle-vue-obligatoire-tous-3-ans-conducteurs-70-ans",
+  "titre": "Royaume-Uni : contrôle de la vue obligatoire tous les 3 ans pour les conducteurs de plus de 70 ans",
+  "chapeau": "Le gouvernement britannique envisage, à partir de 2027, d’instaurer des examens de la vue obligatoires tous les trois ans pour les conducteurs âgés de plus de 70 ans. Un directeur de pratique optique de Boots Opticians recommande aux seniors de réaliser dès maintenant un test de vue complet.",
+  "corps": "## Des contrôles de la vue tous les trois ans envisagés\nLe Parti travailliste, dans le cadre de sa stratégie de sécurité routière, prévoit de rendre obligatoires des bilans de vision pour les titulaires d’un permis de conduire au‑delà de 70 ans. Selon le Department for Transport (DfT), ces contrôles pourraient être intégrés aux renouvellements de permis, avec une fréquence d’un test tous les trois ans. La consultation du DfT, lancée plus tôt dans l’année, n’a pas encore abouti à une décision finale, mais les prévisions indiquent une mise en œuvre probable en 2027.\n\n## Conseils d’un optométriste avant l’entrée en vigueur\nKyla Black, directrice de la pratique optique chez Boots Opticians, invite les conducteurs de plus de 70 ans à ne pas attendre l’obligation légale pour vérifier leur acuité visuelle. Elle préconise de réaliser dès à présent un examen complet afin de détecter d’éventuelles pathologies oculaires, notamment le glaucome, la cataracte ou la dégénérescence maculaire liée à l’âge. Elle rappelle également l’importance de maintenir une ordonnance de lunettes à jour et de porter les verres adaptés lors de la conduite.\n\n## Le test gratuit du NHS ne couvre qu’une partie des exigences\nLes personnes de plus de 60 ans peuvent bénéficier d’un examen de la vue gratuit proposé par le NHS. Ce test inclut uniquement la mesure de l’acuité, qui ne suffit pas à elle seule à satisfaire les critères de vision requis pour la conduite. Le DfT étudie encore la nécessité d’ajouter un examen du champ visuel afin d’évaluer plus précisément l’aptitude à conduire.",
+  "mots_cles": [
+    "vision",
+    "conducteurs",
+    "Royaume-Uni",
+    "contrôle",
+    "optométriste"
+  ],
+  "rubrique": "international",
+  "publie_le": "2027-01-02T14:38:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Optometr%C3%ADa_Estuche_Antiguo.jpg/1280px-Optometr%C3%ADa_Estuche_Antiguo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Armando Olivo Martín del Campo",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optometr%C3%ADa_Estuche_Antiguo.jpg",
+    "legende": "Juego de lentes de prueba para Optometría en estuche de madera antiguo",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optometría Estuche Antiguo.jpg"
+  },
+  "sources": [
+    {
+      "media": "Daily Express",
+      "titre": "'I’m an optometrist - drivers over 70 should do one thing ahead of Andy Burnham new rule'",
+      "url": "https://www.express.co.uk/life-style/cars/2272826/optometrist-older-driver-over-70s-eyesight-test-rules"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
